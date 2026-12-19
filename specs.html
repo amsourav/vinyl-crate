@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vinyl crate: specs and cut list</title>
+<meta name="description" content="Dimensions, cut list, assembly notes and CNC cut files (DXF) for a 12 mm plywood crate that holds about 80 LPs.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--ink:light-dark(#111214,#ececee);--mute:light-dark(#55575c,#a3a5ab);--line:light-dark(#c9cbcf,#2c2e33);--card:light-dark(#f6f6f7,#1d1f22);--acc:#ff4f00;--accink:light-dark(#c23a00,#ff7a3d)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+main{max-width:960px;margin:0 auto;padding:20px 16px 60px}
+h1{font-weight:500;font-size:clamp(30px,5vw,44px);line-height:1.05;margin:8px 0 10px}
+h2{font-weight:500;font-size:clamp(22px,3vw,30px);margin:44px 0 8px}
+p,li{max-width:72ch}
+a{color:var(--accink)}
+.lede{color:var(--mute);font-size:17px}
+.readout{display:flex;flex-wrap:wrap;gap:6px 22px;margin:14px 0 18px;padding:12px 0;border-block:1px solid var(--line)}
+.readout div{display:flex;flex-direction:column}.readout b{font-weight:500;font-size:22px}.readout span{font-size:13px;color:var(--mute)}
+.card{background:var(--card);border-radius:14px;padding:4px 16px 12px;overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600}td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--acc);color:#fff;text-decoration:none;font-weight:500}
+footer{margin-top:48px;font-size:13px;color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+<p><a href="index.html">← 3D model and assembly steps</a></p>
+<h1>Vinyl crate: specs and cut list</h1>
+<p class="lede">An open-top record crate in 12 mm plywood. Six panels, butt joints with glue and screws.</p>
+<div class="readout">
+  <div><b>400 × 360 × 280 mm</b><span>outside, length × width × height</span></div>
+  <div><b>376 × 336 × 268 mm</b><span>inside</span></div>
+  <div><b>about 80 LPs</b><span>90 packed tight</span></div>
+  <div><b>12 mm</b><span>BWR plywood</span></div>
+</div>
+
+<h2>Why these sizes</h2>
+<ul>
+  <li><b>Width:</b> an LP sleeve is 314 mm square and an outer protective sleeve about 325 mm, so 336 mm inside leaves room for both.</li>
+  <li><b>Height:</b> sides are 280 mm, so about 46 mm of each record stands above them for easy flipping.</li>
+  <li><b>Front:</b> a 200 mm lower panel and a 40 mm top rail leave a 40 mm finger gap, like a record-store crate.</li>
+  <li><b>Capacity:</b> every extra 40 mm of length adds about 10 LPs. Change only the side and bottom lengths.</li>
+  <li><b>Sheet use:</b> one crate takes about 0.53 m² of ply, so one 8 × 4 ft sheet makes 4 crates with room for waste.</li>
+</ul>
+
+<h2>Cut list (one crate, 12 mm ply)</h2>
+<p>The sides run the full length, and everything else fits between them.</p>
+<div class="card"><table>
+<tr><th>Part</th><th>Qty</th><th>Size (mm)</th><th>Notes</th></tr>
+<tr><td>A · Side</td><td class="n">2</td><td class="n">400 × 280</td><td>Grain along the 400 mm edge. 100 × 30 mm hand slot, centred, its top 40 mm below the top edge, ends rounded.</td></tr>
+<tr><td>B · Back</td><td class="n">1</td><td class="n">336 × 280</td><td>Fits between the sides, full height.</td></tr>
+<tr><td>C · Front lower panel</td><td class="n">1</td><td class="n">336 × 200</td><td>Fits between the sides, on the floor line.</td></tr>
+<tr><td>D · Front top rail</td><td class="n">1</td><td class="n">336 × 40</td><td>Top edge flush with the sides at 280 mm, leaving a 40 mm finger gap.</td></tr>
+<tr><td>E · Bottom</td><td class="n">1</td><td class="n">376 × 336</td><td>Fits inside all four walls, flush with their bottom edges.</td></tr>
+<tr><td>F · Feet (optional)</td><td class="n">4</td><td class="n">40 × 40</td><td>Rubber or felt pads at the corners.</td></tr>
+</table></div>
+
+<h2>Hardware</h2>
+<ul>
+  <li>30 countersunk wood screws, 4 × 35 mm (buy 40)</li>
+  <li>PVA wood glue (Fevicol SH or similar)</li>
+  <li>Drill, 3 mm bit, countersink bit, screwdriver, 2 clamps, try square</li>
+</ul>
+
+<h2>Screw positions on each side panel</h2>
+<p>Screws go through the sides into the 12 mm edges of B, C, D and E, so each hole sits 6 mm in from an edge. Drill a 25 mm deep pilot into each edge too, or the ply can split.</p>
+<div class="card"><table>
+<tr><th>Line on side A</th><th>Hole positions</th></tr>
+<tr><td>6 mm from back edge</td><td>40, 140, 240 mm up (back B)</td></tr>
+<tr><td>6 mm from front edge</td><td>30, 100, 170 mm up (front panel C); 250, 270 mm up (rail D)</td></tr>
+<tr><td>6 mm up from bottom</td><td>60, 160, 240, 340 mm from front (bottom E)</td></tr>
+</table></div>
+
+<h2>Assembly in short</h2>
+<ol>
+  <li>Glue and screw the back and the front lower panel between the two sides, 3 screws per joint.</li>
+  <li>Fit the top rail with its top edge flush, 2 screws each end. A 40 mm offcut makes a good spacer for the gap.</li>
+  <li>Drop the bottom in flush with the bottom edges, glue it, and screw through the walls into its edges.</li>
+  <li>Check the box is square (both diagonals equal) before the glue sets, within about 20 minutes.</li>
+  <li>Countersink and fill every screw head. Nothing should stick out inside, or it will scuff sleeves.</li>
+</ol>
+<p>Stronger option: a 6 mm deep, 12 mm wide groove 6 mm up from the bottom of all four walls, with the bottom slid in. The bottom then grows to 388 × 348 mm.</p>
+<p>The <a href="index.html">3D page</a> has the full step-by-step drawings.</p>
+
+<h2>Finish</h2>
+<ul>
+  <li><b>Edges:</b> lipping or edge banding on exposed ply edges, then round over the top edges and finger gap by about 3 mm.</li>
+  <li><b>Surface:</b> sand to 180 grit, then a matte PU or melamine polish. Let it cure about a week before loading records.</li>
+  <li><b>Check first:</b> one LP in an outer sleeve should drop in across the width with a few mm to spare. For thick outer sleeves, make the inside 340 mm wide (add 4 mm to B, C, D and E).</li>
+  <li><b>Load:</b> 80 LPs weigh about 18 kg. Don't stack loaded crates.</li>
+</ul>
+
+<h2>Using 18 mm ply instead</h2>
+<p>Keep the inside size. Sides become 412 × 280 mm and the crate grows to 412 × 372 × 280 mm outside. Back, front panel, rail and bottom stay the same, inside depth drops to 262 mm, and screw lines move 9 mm in from each edge.</p>
+
+<h2 id="files">Files</h2>
+<p>DXF files are in millimetres with closed outlines. Outlines are on layer <code>CUT_OUTLINE</code> and 4.5 mm clearance holes on layer <code>DRILL_4.5MM_THROUGH</code>. A CNC router rounds inside corners slightly. Countersink the outside faces by hand after cutting, and flip the second side so its 5-hole edge is at the front.</p>
+<div class="card"><table>
+<tr><th>File</th><th>What it is</th></tr>
+<tr><td><a href="files/vinyl-crate-all-panels-layout.dxf" download>vinyl-crate-all-panels-layout.dxf</a></td><td>All six panels nested on one 1176 × 636 mm sheet. Cheapest to send to a CNC shop.</td></tr>
+<tr><td><a href="files/vinyl-crate-A-side-x2.dxf" download>vinyl-crate-A-side-x2.dxf</a></td><td>Side A, cut 2</td></tr>
+<tr><td><a href="files/vinyl-crate-B-back.dxf" download>vinyl-crate-B-back.dxf</a></td><td>Back B</td></tr>
+<tr><td><a href="files/vinyl-crate-C-front-panel.dxf" download>vinyl-crate-C-front-panel.dxf</a></td><td>Front lower panel C</td></tr>
+<tr><td><a href="files/vinyl-crate-D-top-rail.dxf" download>vinyl-crate-D-top-rail.dxf</a></td><td>Top rail D</td></tr>
+<tr><td><a href="files/vinyl-crate-E-bottom.dxf" download>vinyl-crate-E-bottom.dxf</a></td><td>Bottom E</td></tr>
+<tr><td><a href="files/vinyl-crate.step" download>vinyl-crate.step</a></td><td>Assembled crate, each panel a named part. Opens in Fusion, FreeCAD or Onshape.</td></tr>
+<tr><td><a href="files/vinyl-crate.stl" download>vinyl-crate.stl</a></td><td>Assembled crate as one mesh, in mm, for viewers and slicers.</td></tr>
+</table></div>
+<footer>Design is approximate: measure your own sleeves before cutting.</footer>
+</main>
+</body>
+</html>
