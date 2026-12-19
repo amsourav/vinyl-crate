@@ -8,6 +8,7 @@ An open-top crate for 12-inch LPs in 12 mm plywood, sized like a record-store cr
 - **3D model and assembly steps:** [index.html](index.html), the interactive page (rotate, pull apart, step through assembly)
 - **Specs and cut list:** [specs.html](specs.html)
 - **Cut and CAD files:** [`files/`](files)
+- **Premium version:** [`premium/`](premium), 18 mm birch ply with finger joints and a tenoned bottom, no screws
 
 ## Size
 

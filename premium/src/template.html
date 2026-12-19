@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Premium vinyl crate</title>
+<meta name="claude:search" content="A premium plywood record crate for 12-inch LPs with finger-jointed corners and a through-tenoned bottom, shown as a 3D model you can rotate, pull apart and step through in assembly order. Includes the cut list with outline drawings of every panel, glue-up and finishing steps, and STEP, STL and DXF files for CNC cutting. Similar to a box-joint record crate or a woodworking plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#13110e);--ink:light-dark(#17140f,#efe9df);--mute:light-dark(#5c564c,#aaa294);--line:light-dark(#e2ddd3,#2c2822);--card:light-dark(#f1ede5,#1c1914);--ply:light-dark(#e6d3b0,#c9b28a);--acc:light-dark(#8a5a12,#d9a44c);--view:light-dark(#ece6da,#1b1813)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:20px 16px 64px}
+h1{font-weight:600;font-size:clamp(32px,5.2vw,52px);line-height:1.05;margin:6px 0 10px;letter-spacing:-.015em}
+h2{font-weight:600;font-size:clamp(24px,3.4vw,34px);line-height:1.1;margin:60px 0 10px;letter-spacing:-.01em}
+h3{font-weight:600;font-size:17px;margin:0 0 4px}
+p{margin:0 0 10px;max-width:68ch}
+.lede{color:var(--mute);font-size:17px}
+.readout{display:flex;flex-wrap:wrap;gap:8px 26px;margin:14px 0 18px;padding:12px 0;border-block:1px solid var(--line)}
+.readout div{display:flex;flex-direction:column}
+.readout b{font-weight:600;font-size:22px;line-height:1.15}
+.readout span{font-size:13px;color:var(--mute)}
+#viewer{position:relative;background:var(--view);border-radius:14px;overflow:hidden;height:min(66vh,580px);min-height:340px}
+#viewer canvas{display:block;width:100%;height:100%;touch-action:none}
+#hint{position:absolute;left:14px;bottom:12px;font-size:13px;color:var(--mute);pointer-events:none}
+#loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:15px;padding:20px;text-align:center}
+.controls{display:grid;gap:12px;margin-top:14px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.lab{font-size:13px;color:var(--mute);margin-right:4px}
+button,a.dl{font:500 15px/1 Archivo,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+a.dl{background:var(--acc);border-color:var(--acc);color:light-dark(#fff,#17140f)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.slider{display:flex;align-items:center;gap:12px}
+.slider input{flex:1;max-width:420px;accent-color:var(--acc);height:44px}
+#caption{min-height:3.2em;margin:0}
+#caption b{font-weight:600}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:14px}
+.why div{background:var(--card);border-radius:12px;padding:16px}
+.why p{color:var(--mute);margin:0}
+ol.steps{padding:0;margin:14px 0 0;list-style:none;counter-reset:s;display:grid;gap:10px}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+ol.steps li::before{content:counter(s);font-weight:600;font-size:22px;color:var(--acc)}
+ol.steps p{margin:0;color:var(--mute)}
+table{border-collapse:collapse;width:100%;margin-top:12px}
+th,td{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:500}
+.ltr{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--ply);color:#17140f;font-weight:600;font-size:14px}
+.parts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px;margin-top:16px}
+.pc{margin:0;background:var(--card);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.pc .pic{display:grid;place-items:center;min-height:150px}
+.pc svg{max-width:100%;height:auto}
+.ply{fill:var(--ply);stroke:var(--ink);stroke-width:.8}
+.pc figcaption{display:flex;flex-direction:column;font-size:14px}
+.pc figcaption span{color:var(--mute)}
+ul.kit{padding-left:20px;margin:10px 0}ul.kit li{margin:4px 0;max-width:68ch}
+.note{font-size:14px;color:var(--mute)}
+#dlnote{font-size:14px;color:var(--mute)}
+.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-size:13px}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<h1>Premium vinyl crate</h1>
+<p class="lede">The same record-store crate, rebuilt in 18 mm birch plywood with interlocking finger joints at every corner and a bottom locked in by through-tenons. No screws anywhere: just glue, clean joints and oiled wood.</p>
+<div class="readout">
+  <div><b>412 × 372 × 280 mm</b><span>outside, length × width × height</span></div>
+  <div><b>18 mm birch ply</b><span>one sheet, CNC cut</span></div>
+  <div><b>about 80 LPs</b><span>376 × 336 mm inside</span></div>
+  <div><b>0 screws</b><span>finger joints and tenons, glued</span></div>
+  <div><b>about 6.4 kg</b><span>empty</span></div>
+</div>
+
+<div id="viewer"><div id="loading">Loading the 3D model…</div><div id="hint">Drag to rotate · pinch or scroll to zoom</div></div>
+<div class="controls">
+  <div class="slider"><span class="lab">Pull apart</span><input id="explode" type="range" min="0" max="1" step="0.01" value="0" aria-label="Pull the parts apart"></div>
+  <div class="row" role="group" aria-label="Camera"><span class="lab">View</span><button id="vWhole" aria-pressed="true">Whole crate</button><button id="vCorner" aria-pressed="false">Corner close-up</button><button id="vBottom" aria-pressed="false">From below</button></div>
+  <div class="row" id="stepbtns" role="group" aria-label="Assembly step"><span class="lab">Assembly</span></div>
+  <p id="caption"></p>
+</div>
+
+<h2>What makes it feel premium</h2>
+<div class="why">
+  <div><h3>Finger joints at all four corners</h3><p>Fourteen 20 mm fingers interlock up each back corner and through the front panel. The layered birch edges show on every face, so the joinery is the decoration.</p></div>
+  <div><h3>A bottom you can see is locked in</h3><p>Eight through-tenons pass right through the walls and finish flush on the outside. The floor sits 10 mm up, so the crate stands on its walls like a piece of furniture.</p></div>
+  <div><h3>No hardware, hand-finished edges</h3><p>Everything is glued, with no screw heads or plugs. The fingers are cut 0.5 mm long and sanded flush, then every edge is softened and the wood is oiled.</p></div>
+</div>
+
+<h2>How it goes together</h2>
+<p>Do a full dry fit first. Glue goes on in one session with the crate on its side, then it stays clamped for a day.</p>
+<ol class="steps">
+  <li><div><h3>Dry fit every joint</h3><p>Push each finger and tenon home by hand. If one is tight, sand its cheeks lightly with a block, never the bottom of the notch. Mark the parts in pencil so they go back the same way.</p></div></li>
+  <li><div><h3>Sand the inside faces</h3><p>Sand the inside faces to 180 grit now, while you can reach them. Keep glue areas clean and leave the edges for later.</p></div></li>
+  <li><div><h3>Left side down, bottom in</h3><p>Lay side A flat, inside up. Brush PVA glue on the walls of its two mortises and press the bottom's tenons in. Use a glue with at least 10 minutes of open time, because the whole box goes together in one go.</p></div></li>
+  <li><div><h3>Back and front panel</h3><p>Glue the finger cheeks and the bottom's end tenons, then slide the back (B) and front panel (C) down over the tenons and into side A's fingers.</p></div></li>
+  <li><div><h3>Top rail</h3><p>Glue the rail (D) into the notch at the top front of side A. Its single finger sits in line with the back's top finger.</p></div></li>
+  <li><div><h3>Second side on top and clamp</h3><p>Lower the other side (A) onto all the fingers and tenons at once and tap it down with a mallet over a scrap block. Clamp with two strap clamps, check that both diagonals match, and wipe glue off after about 20 minutes. Leave it for 24 hours.</p></div></li>
+  <li><div><h3>Flush, round and oil</h3><p>Sand the proud fingers and tenon ends flush. Round the outside edges with a 2 mm radius and the hand slots and the front panel's top edge with 3 mm. Sand through 120, 180 and 240 grit, then wipe on two thin coats of hardwax oil and add four felt pads under the corners.</p></div></li>
+</ol>
+
+<h2>Cut list</h2>
+<p>Sizes are the cut sizes, including the 0.5 mm that the fingers and tenons stand proud. All parts fit on one piece of 18 mm birch ply at least %%SHEET%% mm, laid out in the sheet file below.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Part</th><th>Name</th><th>Qty</th><th>Size (mm)</th><th>Details</th></tr></thead><tbody>%%ROWS%%</tbody></table></div>
+<div class="parts">%%CARDS%%</div>
+
+<h2>Materials and finish</h2>
+<ul class="kit">
+  <li><b>Plywood:</b> 18 mm birch ply (often sold as Baltic birch) with no voids in the core, so the layered edges stay clean. Run the face grain along the long edge of every part.</li>
+  <li><b>Glue:</b> PVA wood glue with a long open time, about 100 ml.</li>
+  <li><b>Finish:</b> hardwax oil in matte or satin, two thin coats. It keeps the pale birch colour and is easy to touch up.</li>
+  <li><b>Also:</b> 2 strap clamps, sandpaper in 120, 180 and 240 grit, 4 felt pads, a 2 mm and 3 mm roundover bit or a sanding block.</li>
+</ul>
+
+<h2>Files for the CNC shop</h2>
+<div class="row"><span class="lab">Download</span>
+  <a class="dl" href="%%DL_DXF%%" data-name="premium-crate-all-panels-layout.dxf">Sheet layout DXF</a>
+  <a class="dl" href="%%DL_STEP%%" data-name="premium-crate.step">STEP</a>
+  <a class="dl" href="%%DL_STL%%" data-name="premium-crate.stl">STL</a>
+  <a class="dl" href="%%DL_DXF6%%" data-name="premium-crate-all-panels-layout-6mm-bit.dxf">Layout for a 6 mm bit</a>
+</div>
+<p id="dlnote"></p>
+<ul class="kit">
+  <li><b>All through cuts:</b> no pockets or engraving, so any 2D CNC router can cut it. Units are mm.</li>
+  <li><b>Layers:</b> panel outlines are on <code>CUT_OUTLINE</code>, mortises and hand slots on <code>CUT_INSIDE</code>. Cut the inside shapes first.</li>
+  <li><b>Corner reliefs:</b> every inside corner has a small round relief (a dogbone) so the fingers seat fully. The main files suit a 3 mm bit; use the 6 mm layout if the shop routes 18 mm ply with a 6 mm bit.</li>
+  <li><b>Fit:</b> fingers have 0.15 mm of play per face and mortises 0.2 mm, sized for a sheet that measures 18.0 mm. If the sheet measures more than 0.3 mm off, the files need resizing before cutting.</li>
+</ul>
+<p class="note">The first version of this crate, in 12 mm ply with screwed butt joints, is a separate design and its files are unchanged.</p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+{
+const MODE = '%%MODE%%';
+const L = 412, W = 372, H = 280;
+const EXP = {A1:[0,-1,0], A2:[0,1,0], B:[1,0,0], C:[-1,0,0], D:[-1,0,0.7], E:[0,0,-1]};
+const COL = {A:0xdcc39b, B:0xd2b88d, C:0xe3cca6, D:0xcdb185, E:0xd8be93};
+const STEPS = [
+  {name:'Parts', show:['A1','A2','B','C','D','E'], add:[], exp:.7, text:'<b>Six panels.</b> Two sides (A), back (B), front panel (C), top rail (D) and bottom (E). Pull the slider to see how the fingers and tenons meet.'},
+  {name:'1', show:['A1','E'], add:['E'], exp:.35, text:'<b>Left side down, bottom in.</b> Glue the two mortises in side A and press the bottom\u2019s tenons through.'},
+  {name:'2', show:['A1','E','B','C'], add:['B','C'], exp:.35, text:'<b>Back and front panel.</b> Slide them over the bottom\u2019s end tenons and into side A\u2019s fingers.'},
+  {name:'3', show:['A1','E','B','C','D'], add:['D'], exp:.35, text:'<b>Top rail.</b> Its single finger locks into the notch at the top front of side A.'},
+  {name:'4', show:['A1','E','B','C','D','A2'], add:['A2'], exp:.35, text:'<b>Second side on top.</b> Lower it onto every finger and tenon at once, tap it down, strap-clamp and check the diagonals.'},
+  {name:'Done', show:['A1','A2','B','C','D','E'], add:[], exp:0, text:'<b>Flush, round and oil.</b> Sand the proud ends flush, round the edges and finish with hardwax oil.'},
+];
+const $ = id => document.getElementById(id);
+const viewer = $('viewer'), loading = $('loading'), cap = $('caption'), slider = $('explode');
+const VIEWS = {vWhole:{p:[-560,430,640], t:[0,-10,0]}, vCorner:{p:[440,230,420], t:[190,40,170]}, vBottom:{p:[-420,-430,520], t:[0,-60,0]}};
+let parts = {}, step = 0, camGoal = null;
+
+function b64(s, T){ const bin = atob(s), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return new T(u.buffer); }
+
+function init(mesh){
+  const renderer = new THREE.WebGLRenderer({antialias:true, alpha:true});
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.outputEncoding = THREE.sRGBEncoding;
+  viewer.prepend(renderer.domElement);
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(32, 1, 10, 20000);
+  const controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true; controls.minDistance = 150; controls.maxDistance = 2500;
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x9a8a72, 0.85));
+  const sun = new THREE.DirectionalLight(0xffffff, 0.85); sun.position.set(-500, 900, 700); scene.add(sun);
+  const fill = new THREE.DirectionalLight(0xffffff, 0.3); fill.position.set(700, 200, -500); scene.add(fill);
+  const root = new THREE.Group(); root.rotation.x = -Math.PI/2; scene.add(root);
+  const inner = new THREE.Group(); inner.position.set(-L/2, -W/2, -H/2); root.add(inner);
+  for (const m of mesh){
+    const pos = b64(m.v, Int16Array), f32 = new Float32Array(pos.length);
+    for (let i = 0; i < pos.length; i++) f32[i] = pos[i] / 10;
+    const g = new THREE.BufferGeometry();
+    g.setAttribute('position', new THREE.BufferAttribute(f32, 3));
+    g.setIndex(new THREE.BufferAttribute(b64(m.f, Uint16Array), 1));
+    const flat = g.toNonIndexed(); flat.computeVertexNormals();
+    const mat = new THREE.MeshStandardMaterial({color:COL[m.key], roughness:.78, metalness:0, polygonOffset:true, polygonOffsetFactor:1, polygonOffsetUnits:1});
+    const grp = new THREE.Group();
+    grp.add(new THREE.Mesh(flat, mat));
+    grp.add(new THREE.LineSegments(new THREE.EdgesGeometry(g, 25), new THREE.LineBasicMaterial({color:0x2b241a, transparent:true, opacity:.5})));
+    inner.add(grp);
+    parts[m.id] = {grp, mat, dir:EXP[m.id] || [0,0,0]};
+  }
+  loading.remove();
+  function size(){ const w = viewer.clientWidth, h = viewer.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+  const ro = new ResizeObserver(size); ro.observe(viewer); size();
+  function setView(id, instant){
+    const v = VIEWS[id];
+    for (const k in VIEWS) $(k).setAttribute('aria-pressed', k === id);
+    const far = camera.aspect < .9 ? 1.35 : 1;
+    camGoal = {p:new THREE.Vector3(...v.p).multiplyScalar(far), t:new THREE.Vector3(...v.t)};
+    if (instant || matchMedia('(prefers-reduced-motion: reduce)').matches){ camera.position.copy(camGoal.p); controls.target.copy(camGoal.t); camGoal = null; }
+  }
+  function explode(e){ for (const id in parts){ const p = parts[id]; p.grp.position.set(p.dir[0]*e*230, p.dir[1]*e*230, p.dir[2]*e*230); } }
+  function setStep(i){
+    step = i; const s = STEPS[i];
+    for (const id in parts){
+      const p = parts[id]; p.grp.visible = s.show.includes(id);
+      const isNew = s.add.includes(id);
+      p.mat.emissive.setHex(isNew ? 0x8a5a12 : 0x000000); p.mat.emissiveIntensity = isNew ? .45 : 0;
+    }
+    slider.value = s.exp; explode(s.exp);
+    cap.innerHTML = s.text;
+    document.querySelectorAll('#stepbtns button').forEach((b, j) => b.setAttribute('aria-pressed', j === i));
+  }
+  const bar = $('stepbtns');
+  STEPS.forEach((s, i) => { const b = document.createElement('button'); b.textContent = s.name === 'Parts' || s.name === 'Done' ? s.name : 'Step ' + s.name; b.setAttribute('aria-pressed', 'false'); b.addEventListener('click', () => setStep(i)); bar.append(b); });
+  slider.addEventListener('input', () => explode(+slider.value));
+  for (const k in VIEWS) $(k).addEventListener('click', () => setView(k));
+  controls.addEventListener('start', () => { camGoal = null; });
+  setView('vWhole', true); setStep(0);
+  (function loop(){
+    requestAnimationFrame(loop);
+    if (camGoal){ camera.position.lerp(camGoal.p, .12); controls.target.lerp(camGoal.t, .12); if (camera.position.distanceTo(camGoal.p) < 1) camGoal = null; }
+    controls.update(); renderer.render(scene, camera);
+  })();
+}
+
+if (!window.THREE || !THREE.OrbitControls){
+  loading.textContent = 'The 3D view could not load here. The steps, cut list and files below still work.';
+} else {
+  fetch('mesh.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(init).catch(() => { loading.textContent = 'The 3D model could not load here. The steps, cut list and files below still work.'; });
+}
+
+const note = $('dlnote');
+note.textContent = MODE === 'artifact' ? 'STEP opens in Fusion, FreeCAD or Onshape with each panel as its own named part. The sheet layout DXF is what the CNC shop needs.' : 'STEP opens in Fusion, FreeCAD or Onshape with each panel as its own named part. The sheet layout DXF is what the CNC shop needs; single-panel DXFs are in the files folder.';
+if (MODE === 'artifact' && window.claude && claude.use){
+  claude.use('downloads').then(dl => {
+    if (!dl) return;
+    document.querySelectorAll('a.dl[data-name]').forEach(a => a.addEventListener('click', async e => {
+      e.preventDefault();
+      try {
+        const r = await fetch(a.getAttribute('href')); if (!r.ok) throw new Error(r.status);
+        await dl.save({filename:a.dataset.name, data:await r.text()});
+      } catch (err) { note.textContent = 'That download didn\u2019t go through. Try again in a moment.'; }
+    }));
+  });
+}
+}
+</script>
+</body>
+</html>
