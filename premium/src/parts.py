@@ -12,8 +12,8 @@ G   = 0.25    # gap between bottom panel edge and wall faces
 S   = 20.0    # finger pitch
 IN_L, IN_W = 376.0, 336.0   # inside length, width
 H   = 280.0   # outside height
-FRONT_H = 200.0             # top of front lower panel
-RAIL_Z0 = 240.0             # bottom of front top rail
+FRONT_H = 180.0             # top of front lower panel
+RAIL_Z0 = 220.0             # bottom of front top rail (60 mm rail: HyperFabs min part size is 50 mm)
 BOT_Z0  = 10.0              # underside of bottom panel (raised, so the crate stands on its walls)
 L = IN_L + 2*T              # 412
 W = IN_W + 2*T              # 372
@@ -67,9 +67,9 @@ def edge_points(intervals, u_owned, u_notch, ascending):
 # ownership, k = segment index from the floor
 side_back_owned  = lambda k: k % 2 == 0           # side owns even at the back corner
 def side_front_owned(k):                           # side at the front corner
-    if k <= 9:  return k % 2 == 0                  # front lower panel: side owns even
-    if k <= 12: return True                        # finger gap + lower half of rail
-    return False                                   # rail owns the top segment
+    if k <= 8:  return k % 2 == 0                  # front lower panel 0-180: side owns even
+    if k <= 10: return True                        # 40 mm finger gap 180-220
+    return k == 12                                 # rail 220-280: rail owns 11 and 13, side owns 12
 
 def rect(cx, cy, w, h):
     return [(cx-w/2, cy-h/2), (cx+w/2, cy-h/2), (cx+w/2, cy+h/2), (cx-w/2, cy+h/2)]
@@ -111,8 +111,8 @@ def end_panel(z_lo, z_hi, owned_fn):
     return clean(pts)
 
 back_owned  = lambda k: k % 2 == 1
-front_owned = lambda k: k % 2 == 1     # k 0..9
-rail_owned  = lambda k: k == 13
+front_owned = lambda k: k % 2 == 1     # k 0..8
+rail_owned  = lambda k: k in (11, 13)
 
 def back():
     m = [rect(y, BOT_Z0 + T/2, END_TENON_W + 2*CM, T + 2*CM) for y in END_TENON_Y]

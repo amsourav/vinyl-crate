@@ -41,7 +41,7 @@ footer{margin-top:48px;font-size:13px;color:var(--mute)}
 <ul>
   <li><b>Width:</b> an LP sleeve is 314 mm square and an outer protective sleeve about 325 mm, so 336 mm inside leaves room for both.</li>
   <li><b>Height:</b> sides are 280 mm, so about 46 mm of each record stands above them for easy flipping.</li>
-  <li><b>Front:</b> a 200 mm lower panel and a 40 mm top rail leave a 40 mm finger gap, like a record-store crate.</li>
+  <li><b>Front:</b> a 200 mm lower panel and a 50 mm top rail leave a 30 mm finger gap. The rail is 50 mm because the CNC shop won’t cut parts narrower than 50 mm, like a record-store crate.</li>
   <li><b>Capacity:</b> every extra 40 mm of length adds about 10 LPs. Change only the side and bottom lengths.</li>
   <li><b>Sheet use:</b> one crate takes about 0.53 m² of ply, so one 8 × 4 ft sheet makes 4 crates with room for waste.</li>
 </ul>
@@ -53,7 +53,7 @@ footer{margin-top:48px;font-size:13px;color:var(--mute)}
 <tr><td>A · Side</td><td class="n">2</td><td class="n">400 × 280</td><td>Grain along the 400 mm edge. 100 × 30 mm hand slot, centred, its top 40 mm below the top edge, ends rounded.</td></tr>
 <tr><td>B · Back</td><td class="n">1</td><td class="n">336 × 280</td><td>Fits between the sides, full height.</td></tr>
 <tr><td>C · Front lower panel</td><td class="n">1</td><td class="n">336 × 200</td><td>Fits between the sides, on the floor line.</td></tr>
-<tr><td>D · Front top rail</td><td class="n">1</td><td class="n">336 × 40</td><td>Top edge flush with the sides at 280 mm, leaving a 40 mm finger gap.</td></tr>
+<tr><td>D · Front top rail</td><td class="n">1</td><td class="n">336 × 50</td><td>Top edge flush with the sides at 280 mm, leaving a 30 mm finger gap.</td></tr>
 <tr><td>E · Bottom</td><td class="n">1</td><td class="n">376 × 336</td><td>Fits inside all four walls, flush with their bottom edges.</td></tr>
 <tr><td>F · Feet (optional)</td><td class="n">4</td><td class="n">40 × 40</td><td>Rubber or felt pads at the corners.</td></tr>
 </table></div>
@@ -70,14 +70,14 @@ footer{margin-top:48px;font-size:13px;color:var(--mute)}
 <div class="card"><table>
 <tr><th>Line on side A</th><th>Hole positions</th></tr>
 <tr><td>6 mm from back edge</td><td>40, 140, 240 mm up (back B)</td></tr>
-<tr><td>6 mm from front edge</td><td>30, 100, 170 mm up (front panel C); 250, 270 mm up (rail D)</td></tr>
+<tr><td>6 mm from front edge</td><td>30, 100, 170 mm up (front panel C); 243, 267 mm up (rail D)</td></tr>
 <tr><td>6 mm up from bottom</td><td>60, 160, 240, 340 mm from front (bottom E)</td></tr>
 </table></div>
 
 <h2>Assembly in short</h2>
 <ol>
   <li>Glue and screw the back and the front lower panel between the two sides, 3 screws per joint.</li>
-  <li>Fit the top rail with its top edge flush, 2 screws each end. A 40 mm offcut makes a good spacer for the gap.</li>
+  <li>Fit the top rail with its top edge flush, 2 screws each end. A 30 mm offcut makes a good spacer for the gap.</li>
   <li>Drop the bottom in flush with the bottom edges, glue it, and screw through the walls into its edges.</li>
   <li>Check the box is square (both diagonals equal) before the glue sets, within about 20 minutes.</li>
   <li>Countersink and fill every screw head. Nothing should stick out inside, or it will scuff sleeves.</li>
@@ -96,17 +96,17 @@ footer{margin-top:48px;font-size:13px;color:var(--mute)}
 <h2>Using 18 mm ply instead</h2>
 <p>Keep the inside size. Sides become 412 × 280 mm and the crate grows to 412 × 372 × 280 mm outside. Back, front panel, rail and bottom stay the same, inside depth drops to 262 mm, and screw lines move 9 mm in from each edge.</p>
 
-<h2 id="sheet">A full 8 × 4 ft sheet: five crates and spares</h2>
-<p>One standard 2440 × 1220 mm sheet of 12 mm ply holds every part for five crates, plus three spare top rails, with 8 mm gaps between parts and from the sheet edge. The parts cover about 89% of the sheet. The fit is tight: there is only 4 mm to spare across the sheet's width, so check that the sheet measures a full 1220 mm.</p>
-<div class="card" style="padding:10px;overflow-x:auto;background:#fbfaf7"><img src="files/vinyl-crate-5x-8x4-sheet.svg" alt="Layout of an 8 by 4 foot sheet with all panels for five crates and three spare rails" style="display:block;width:100%;min-width:640px;height:auto"></div>
-<p>Crate parts: 10 sides, 5 backs, 5 front panels, 5 top rails and 5 bottoms. Spares: three top rails turned sideways to fill the last gap, so their face grain runs across.</p>
+<h2 id="sheet">Four crates in one cutting file</h2>
+<p>HyperFabs accepts drawings up to 2000 mm on a side, so this file nests every part for four crates into 1968 × 1200 mm, with 8 mm gaps. That also fits on one standard 2440 × 1220 mm sheet. The parts fill about 89% of the drawing.</p>
+<div class="card" style="padding:10px;overflow-x:auto;background:#fbfaf7"><img src="files/vinyl-crate-4x-layout.svg" alt="Layout of all panels for four crates in one drawing" style="display:block;width:100%;min-width:640px;height:auto"></div>
+<p>Parts: 8 sides, 4 backs, 4 front panels, 4 top rails and 4 bottoms.</p>
 
 <h2 id="files">Files</h2>
 <p>DXF files are in millimetres with closed outlines. Outlines are on layer <code>CUT_OUTLINE</code> and 4.5 mm clearance holes on layer <code>DRILL_4.5MM_THROUGH</code>. A CNC router rounds inside corners slightly. Countersink the outside faces by hand after cutting, and flip the second side so its 5-hole edge is at the front.</p>
 <div class="card"><table>
 <tr><th>File</th><th>What it is</th></tr>
 <tr><td><a href="files/vinyl-crate-all-panels-layout.dxf" download>vinyl-crate-all-panels-layout.dxf</a></td><td>All six panels nested on one 1176 × 636 mm sheet. Cheapest to send to a CNC shop.</td></tr>
-<tr><td><a href="files/vinyl-crate-5x-8x4-sheet.dxf" download>vinyl-crate-5x-8x4-sheet.dxf</a></td><td>Five crates and three spare rails on one 2440 × 1220 mm sheet.</td></tr>
+<tr><td><a href="files/vinyl-crate-4x-layout.dxf" download>vinyl-crate-4x-layout.dxf</a></td><td>Four crates in one 1968 × 1200 mm drawing, under HyperFabs’ 2000 mm limit.</td></tr>
 <tr><td><a href="files/vinyl-crate-A-side-x2.dxf" download>vinyl-crate-A-side-x2.dxf</a></td><td>Side A, cut 2</td></tr>
 <tr><td><a href="files/vinyl-crate-B-back.dxf" download>vinyl-crate-B-back.dxf</a></td><td>Back B</td></tr>
 <tr><td><a href="files/vinyl-crate-C-front-panel.dxf" download>vinyl-crate-C-front-panel.dxf</a></td><td>Front lower panel C</td></tr>

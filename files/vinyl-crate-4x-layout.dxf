@@ -489,7 +489,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461394.2230787035
+2461394.8881828706
   9
 $TDUCREATE
  40
@@ -497,7 +497,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461394.2230787035
+2461394.8881828706
   9
 $TDUUPDATE
  40
@@ -549,7 +549,7 @@ $SPLINESEGS
   9
 $HANDSEED
   5
-119
+CD
   9
 $SURFTAB1
  70
@@ -929,11 +929,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{1A21A060-F8FC-4FD0-B2C9-29D5A2ADF2A0}
+{304F38C4-71A4-4712-BDA3-AF729A922339}
   9
 $VERSIONGUID
   2
-{8471FB91-E7CC-4DF2-A693-87DE0EAC2768}
+{EAAB2F47-2D29-4533-976F-47B27CB1DADE}
   9
 $EXTNAMES
 290
@@ -1549,7 +1549,7 @@ LAYER
 100
 AcDbSymbolTable
  70
-6
+5
   0
 LAYER
   5
@@ -1673,30 +1673,6 @@ Continuous
 347
 21
   0
-LAYER
-  5
-32
-330
-1
-100
-AcDbSymbolTableRecord
-100
-AcDbLayerTableRecord
-  2
-SHEET
- 70
-0
- 62
-8
-  6
-Continuous
-370
--3
-390
-13
-347
-21
-  0
 ENDTAB
   0
 TABLE
@@ -1797,7 +1773,7 @@ ACAD
   0
 APPID
   5
-116
+CA
 330
 3
 100
@@ -1811,7 +1787,7 @@ HATCHBACKGROUNDCOLOR
   0
 APPID
   5
-117
+CB
 330
 3
 100
@@ -2121,13 +2097,13 @@ ENTITIES
   0
 LWPOLYLINE
   5
-33
+32
 330
 17
 100
 AcDbEntity
   8
-SHEET
+CUT_OUTLINE
 100
 AcDbPolyline
  90
@@ -2139,17 +2115,49 @@ AcDbPolyline
  20
 0.0
  10
-2440.0
+376.0
  20
 0.0
  10
-2440.0
+376.0
  20
-1220.0
+336.0
  10
 0.0
  20
-1220.0
+336.0
+  0
+LWPOLYLINE
+  5
+33
+330
+17
+100
+AcDbEntity
+  8
+CUT_OUTLINE
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+384.0
+ 20
+0.0
+ 10
+760.0
+ 20
+0.0
+ 10
+760.0
+ 20
+336.0
+ 10
+384.0
+ 20
+336.0
   0
 LWPOLYLINE
   5
@@ -2167,23 +2175,23 @@ AcDbPolyline
  70
 1
  10
-8.0
+768.0
  20
-8.0
+0.0
  10
-384.0
+1144.0
  20
-8.0
+0.0
  10
-384.0
+1144.0
  20
-344.0
+336.0
  10
-8.0
+768.0
  20
-344.0
+336.0
   0
-TEXT
+LWPOLYLINE
   5
 35
 330
@@ -2191,27 +2199,29 @@ TEXT
 100
 AcDbEntity
   8
-LABEL
+CUT_OUTLINE
 100
-AcDbText
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-28.0
+1152.0
  20
-28.0
- 30
 0.0
- 40
-11.0
-  1
-E
- 11
-28.0
- 21
-28.0
- 31
+ 10
+1528.0
+ 20
 0.0
-100
-AcDbText
+ 10
+1528.0
+ 20
+336.0
+ 10
+1152.0
+ 20
+336.0
   0
 LWPOLYLINE
   5
@@ -2229,23 +2239,23 @@ AcDbPolyline
  70
 1
  10
-392.0
+1536.0
  20
-8.0
+0.0
  10
-768.0
+1872.0
  20
-8.0
+0.0
  10
-768.0
+1872.0
  20
-344.0
+200.0
  10
-392.0
+1536.0
  20
-344.0
+200.0
   0
-TEXT
+CIRCLE
   5
 37
 330
@@ -2253,29 +2263,19 @@ TEXT
 100
 AcDbEntity
   8
-LABEL
+DRILL_4.5MM_THROUGH
 100
-AcDbText
+AcDbCircle
  10
-412.0
+1604.0
  20
-28.0
+6.0
  30
 0.0
  40
-11.0
-  1
-E
- 11
-412.0
- 21
-28.0
- 31
-0.0
-100
-AcDbText
+2.25
   0
-LWPOLYLINE
+CIRCLE
   5
 38
 330
@@ -2283,31 +2283,19 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-CUT_OUTLINE
+DRILL_4.5MM_THROUGH
 100
-AcDbPolyline
- 90
-4
- 70
-1
+AcDbCircle
  10
-776.0
+1704.0
  20
-8.0
- 10
-1152.0
- 20
-8.0
- 10
-1152.0
- 20
-344.0
- 10
-776.0
- 20
-344.0
+6.0
+ 30
+0.0
+ 40
+2.25
   0
-TEXT
+CIRCLE
   5
 39
 330
@@ -2315,27 +2303,17 @@ TEXT
 100
 AcDbEntity
   8
-LABEL
+DRILL_4.5MM_THROUGH
 100
-AcDbText
+AcDbCircle
  10
-796.0
+1804.0
  20
-28.0
+6.0
  30
 0.0
  40
-11.0
-  1
-E
- 11
-796.0
- 21
-28.0
- 31
-0.0
-100
-AcDbText
+2.25
   0
 LWPOLYLINE
   5
@@ -2353,23 +2331,23 @@ AcDbPolyline
  70
 1
  10
-1160.0
+1536.0
  20
-8.0
+208.0
+ 10
+1872.0
+ 20
+208.0
+ 10
+1872.0
+ 20
+258.0
  10
 1536.0
  20
-8.0
- 10
-1536.0
- 20
-344.0
- 10
-1160.0
- 20
-344.0
+258.0
   0
-TEXT
+LWPOLYLINE
   5
 3B
 330
@@ -2377,27 +2355,29 @@ TEXT
 100
 AcDbEntity
   8
-LABEL
+CUT_OUTLINE
 100
-AcDbText
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-1180.0
+1536.0
  20
-28.0
- 30
-0.0
- 40
-11.0
-  1
-E
- 11
-1180.0
- 21
-28.0
- 31
-0.0
-100
-AcDbText
+266.0
+ 10
+1872.0
+ 20
+266.0
+ 10
+1872.0
+ 20
+316.0
+ 10
+1536.0
+ 20
+316.0
   0
 LWPOLYLINE
   5
@@ -2415,55 +2395,25 @@ AcDbPolyline
  70
 1
  10
-1544.0
- 20
-8.0
- 10
-1920.0
- 20
-8.0
- 10
-1920.0
+0.0
  20
 344.0
  10
-1544.0
+400.0
  20
 344.0
-  0
-TEXT
-  5
-3D
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
  10
-1564.0
+400.0
  20
-28.0
- 30
+624.0
+ 10
 0.0
- 40
-11.0
-  1
-E
- 11
-1564.0
- 21
-28.0
- 31
-0.0
-100
-AcDbText
+ 20
+624.0
   0
 LWPOLYLINE
   5
-3E
+3D
 330
 17
 100
@@ -2477,21 +2427,45 @@ AcDbPolyline
  70
 1
  10
-1928.0
+165.0
  20
-8.0
+554.0
  10
-2264.0
+235.0
  20
-8.0
+554.0
+ 42
+1.0
  10
-2264.0
+235.0
  20
-208.0
+584.0
  10
-1928.0
+165.0
  20
-208.0
+584.0
+ 42
+1.0
+  0
+CIRCLE
+  5
+3E
+330
+17
+100
+AcDbEntity
+  8
+DRILL_4.5MM_THROUGH
+100
+AcDbCircle
+ 10
+394.0
+ 20
+384.0
+ 30
+0.0
+ 40
+2.25
   0
 CIRCLE
   5
@@ -2505,9 +2479,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1996.0
+394.0
  20
-14.0
+484.0
  30
 0.0
  40
@@ -2525,9 +2499,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-2096.0
+394.0
  20
-14.0
+584.0
  30
 0.0
  40
@@ -2545,15 +2519,15 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-2196.0
+6.0
  20
-14.0
+374.0
  30
 0.0
  40
 2.25
   0
-TEXT
+CIRCLE
   5
 42
 330
@@ -2561,29 +2535,19 @@ TEXT
 100
 AcDbEntity
   8
-LABEL
+DRILL_4.5MM_THROUGH
 100
-AcDbText
+AcDbCircle
  10
-1948.0
+6.0
  20
-28.0
+444.0
  30
 0.0
  40
-11.0
-  1
-C
- 11
-1948.0
- 21
-28.0
- 31
-0.0
-100
-AcDbText
+2.25
   0
-LWPOLYLINE
+CIRCLE
   5
 43
 330
@@ -2591,31 +2555,19 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-CUT_OUTLINE
+DRILL_4.5MM_THROUGH
 100
-AcDbPolyline
- 90
-4
- 70
-1
+AcDbCircle
  10
-1928.0
+6.0
  20
-216.0
- 10
-2264.0
- 20
-216.0
- 10
-2264.0
- 20
-256.0
- 10
-1928.0
- 20
-256.0
+514.0
+ 30
+0.0
+ 40
+2.25
   0
-TEXT
+CIRCLE
   5
 44
 330
@@ -2623,29 +2575,19 @@ TEXT
 100
 AcDbEntity
   8
-LABEL
+DRILL_4.5MM_THROUGH
 100
-AcDbText
+AcDbCircle
  10
-1948.0
+6.0
  20
-236.0
+587.0
  30
 0.0
  40
-11.0
-  1
-D
- 11
-1948.0
- 21
-236.0
- 31
-0.0
-100
-AcDbText
+2.25
   0
-LWPOLYLINE
+CIRCLE
   5
 45
 330
@@ -2653,31 +2595,19 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-CUT_OUTLINE
+DRILL_4.5MM_THROUGH
 100
-AcDbPolyline
- 90
-4
- 70
-1
+AcDbCircle
  10
-1928.0
+6.0
  20
-264.0
- 10
-2264.0
- 20
-264.0
- 10
-2264.0
- 20
-304.0
- 10
-1928.0
- 20
-304.0
+611.0
+ 30
+0.0
+ 40
+2.25
   0
-TEXT
+CIRCLE
   5
 46
 330
@@ -2685,29 +2615,19 @@ TEXT
 100
 AcDbEntity
   8
-LABEL
+DRILL_4.5MM_THROUGH
 100
-AcDbText
+AcDbCircle
  10
-1948.0
+60.0
  20
-284.0
+350.0
  30
 0.0
  40
-11.0
-  1
-D
- 11
-1948.0
- 21
-284.0
- 31
-0.0
-100
-AcDbText
+2.25
   0
-LWPOLYLINE
+CIRCLE
   5
 47
 330
@@ -2715,31 +2635,19 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-CUT_OUTLINE
+DRILL_4.5MM_THROUGH
 100
-AcDbPolyline
- 90
-4
- 70
-1
+AcDbCircle
  10
-2312.0
+160.0
  20
-8.0
- 10
-2312.0
- 20
-344.0
- 10
-2272.0
- 20
-344.0
- 10
-2272.0
- 20
-8.000000000000002
+350.0
+ 30
+0.0
+ 40
+2.25
   0
-TEXT
+CIRCLE
   5
 48
 330
@@ -2747,33 +2655,41 @@ TEXT
 100
 AcDbEntity
   8
-LABEL
+DRILL_4.5MM_THROUGH
 100
-AcDbText
+AcDbCircle
  10
-2300.0
+240.0
  20
-48.0
+350.0
  30
 0.0
  40
-11.0
-  1
-D spare, grain across
- 50
-90.0
- 11
-2300.0
- 21
-48.0
- 31
-0.0
+2.25
+  0
+CIRCLE
+  5
+49
+330
+17
 100
-AcDbText
+AcDbEntity
+  8
+DRILL_4.5MM_THROUGH
+100
+AcDbCircle
+ 10
+340.0
+ 20
+350.0
+ 30
+0.0
+ 40
+2.25
   0
 LWPOLYLINE
   5
-49
+4A
 330
 17
 100
@@ -2787,53 +2703,21 @@ AcDbPolyline
  70
 1
  10
-2360.0
- 20
-8.0
- 10
-2360.0
+408.0
  20
 344.0
  10
-2320.0
+808.0
  20
 344.0
  10
-2320.0
+808.0
  20
-8.000000000000002
-  0
-TEXT
-  5
-4A
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
+624.0
  10
-2348.0
+408.0
  20
-48.0
- 30
-0.0
- 40
-11.0
-  1
-D spare, grain across
- 50
-90.0
- 11
-2348.0
- 21
-48.0
- 31
-0.0
-100
-AcDbText
+624.0
   0
 LWPOLYLINE
   5
@@ -2851,23 +2735,27 @@ AcDbPolyline
  70
 1
  10
-2408.0
+573.0
  20
-8.0
+554.0
  10
-2408.0
+643.0
  20
-344.0
+554.0
+ 42
+1.0
  10
-2368.0
+643.0
  20
-344.0
+584.0
  10
-2368.0
+573.0
  20
-8.000000000000002
+584.0
+ 42
+1.0
   0
-TEXT
+CIRCLE
   5
 4C
 330
@@ -2875,31 +2763,19 @@ TEXT
 100
 AcDbEntity
   8
-LABEL
+DRILL_4.5MM_THROUGH
 100
-AcDbText
+AcDbCircle
  10
-2396.0
+802.0
  20
-48.0
+384.0
  30
 0.0
  40
-11.0
-  1
-D spare, grain across
- 50
-90.0
- 11
-2396.0
- 21
-48.0
- 31
-0.0
-100
-AcDbText
+2.25
   0
-LWPOLYLINE
+CIRCLE
   5
 4D
 330
@@ -2907,31 +2783,19 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-CUT_OUTLINE
+DRILL_4.5MM_THROUGH
 100
-AcDbPolyline
- 90
-4
- 70
-1
+AcDbCircle
  10
-8.0
+802.0
  20
-352.0
- 10
-408.0
- 20
-352.0
- 10
-408.0
- 20
-632.0
- 10
-8.0
- 20
-632.0
+484.0
+ 30
+0.0
+ 40
+2.25
   0
-LWPOLYLINE
+CIRCLE
   5
 4E
 330
@@ -2939,33 +2803,17 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-CUT_OUTLINE
+DRILL_4.5MM_THROUGH
 100
-AcDbPolyline
- 90
-4
- 70
-1
+AcDbCircle
  10
-173.0
+802.0
  20
-562.0
- 10
-243.0
- 20
-562.0
- 42
-1.0
- 10
-243.0
- 20
-592.0
- 10
-173.0
- 20
-592.0
- 42
-1.0
+584.0
+ 30
+0.0
+ 40
+2.25
   0
 CIRCLE
   5
@@ -2979,9 +2827,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-402.0
+414.0
  20
-392.0
+374.0
  30
 0.0
  40
@@ -2999,9 +2847,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-402.0
+414.0
  20
-492.0
+444.0
  30
 0.0
  40
@@ -3019,9 +2867,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-402.0
+414.0
  20
-592.0
+514.0
  30
 0.0
  40
@@ -3039,9 +2887,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-14.0
+414.0
  20
-382.0
+587.0
  30
 0.0
  40
@@ -3059,9 +2907,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-14.0
+414.0
  20
-452.0
+611.0
  30
 0.0
  40
@@ -3079,9 +2927,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-14.0
+468.0
  20
-522.0
+350.0
  30
 0.0
  40
@@ -3099,9 +2947,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-14.0
+568.0
  20
-602.0
+350.0
  30
 0.0
  40
@@ -3119,9 +2967,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-14.0
+648.0
  20
-622.0
+350.0
  30
 0.0
  40
@@ -3139,15 +2987,15 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-68.0
+748.0
  20
-358.0
+350.0
  30
 0.0
  40
 2.25
   0
-CIRCLE
+LWPOLYLINE
   5
 58
 330
@@ -3155,19 +3003,31 @@ CIRCLE
 100
 AcDbEntity
   8
-DRILL_4.5MM_THROUGH
+CUT_OUTLINE
 100
-AcDbCircle
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-168.0
+816.0
  20
-358.0
- 30
-0.0
- 40
-2.25
+344.0
+ 10
+1216.0
+ 20
+344.0
+ 10
+1216.0
+ 20
+624.0
+ 10
+816.0
+ 20
+624.0
   0
-CIRCLE
+LWPOLYLINE
   5
 59
 330
@@ -3175,17 +3035,33 @@ CIRCLE
 100
 AcDbEntity
   8
-DRILL_4.5MM_THROUGH
+CUT_OUTLINE
 100
-AcDbCircle
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-248.0
+981.0
  20
-358.0
- 30
-0.0
- 40
-2.25
+554.0
+ 10
+1051.0
+ 20
+554.0
+ 42
+1.0
+ 10
+1051.0
+ 20
+584.0
+ 10
+981.0
+ 20
+584.0
+ 42
+1.0
   0
 CIRCLE
   5
@@ -3199,15 +3075,15 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-348.0
+1210.0
  20
-358.0
+384.0
  30
 0.0
  40
 2.25
   0
-TEXT
+CIRCLE
   5
 5B
 330
@@ -3215,29 +3091,19 @@ TEXT
 100
 AcDbEntity
   8
-LABEL
+DRILL_4.5MM_THROUGH
 100
-AcDbText
+AcDbCircle
  10
-28.0
+1210.0
  20
-372.0
+484.0
  30
 0.0
  40
-11.0
-  1
-A
- 11
-28.0
- 21
-372.0
- 31
-0.0
-100
-AcDbText
+2.25
   0
-LWPOLYLINE
+CIRCLE
   5
 5C
 330
@@ -3245,31 +3111,19 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-CUT_OUTLINE
+DRILL_4.5MM_THROUGH
 100
-AcDbPolyline
- 90
-4
- 70
-1
+AcDbCircle
  10
-416.0
+1210.0
  20
-352.0
- 10
-816.0
- 20
-352.0
- 10
-816.0
- 20
-632.0
- 10
-416.0
- 20
-632.0
+584.0
+ 30
+0.0
+ 40
+2.25
   0
-LWPOLYLINE
+CIRCLE
   5
 5D
 330
@@ -3277,33 +3131,17 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-CUT_OUTLINE
+DRILL_4.5MM_THROUGH
 100
-AcDbPolyline
- 90
-4
- 70
-1
+AcDbCircle
  10
-581.0
+822.0
  20
-562.0
- 10
-651.0
- 20
-562.0
- 42
-1.0
- 10
-651.0
- 20
-592.0
- 10
-581.0
- 20
-592.0
- 42
-1.0
+374.0
+ 30
+0.0
+ 40
+2.25
   0
 CIRCLE
   5
@@ -3317,9 +3155,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-810.0
+822.0
  20
-392.0
+444.0
  30
 0.0
  40
@@ -3337,9 +3175,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-810.0
+822.0
  20
-492.0
+514.0
  30
 0.0
  40
@@ -3357,9 +3195,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-810.0
+822.0
  20
-592.0
+587.0
  30
 0.0
  40
@@ -3377,9 +3215,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-422.0
+822.0
  20
-382.0
+611.0
  30
 0.0
  40
@@ -3397,9 +3235,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-422.0
+876.0
  20
-452.0
+350.0
  30
 0.0
  40
@@ -3417,9 +3255,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-422.0
+976.0
  20
-522.0
+350.0
  30
 0.0
  40
@@ -3437,9 +3275,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-422.0
+1056.0
  20
-602.0
+350.0
  30
 0.0
  40
@@ -3457,15 +3295,15 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-422.0
+1156.0
  20
-622.0
+350.0
  30
 0.0
  40
 2.25
   0
-CIRCLE
+LWPOLYLINE
   5
 66
 330
@@ -3473,19 +3311,31 @@ CIRCLE
 100
 AcDbEntity
   8
-DRILL_4.5MM_THROUGH
+CUT_OUTLINE
 100
-AcDbCircle
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-476.0
+1224.0
  20
-358.0
- 30
-0.0
- 40
-2.25
+344.0
+ 10
+1624.0
+ 20
+344.0
+ 10
+1624.0
+ 20
+624.0
+ 10
+1224.0
+ 20
+624.0
   0
-CIRCLE
+LWPOLYLINE
   5
 67
 330
@@ -3493,17 +3343,33 @@ CIRCLE
 100
 AcDbEntity
   8
-DRILL_4.5MM_THROUGH
+CUT_OUTLINE
 100
-AcDbCircle
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-576.0
+1389.0
  20
-358.0
- 30
-0.0
- 40
-2.25
+554.0
+ 10
+1459.0
+ 20
+554.0
+ 42
+1.0
+ 10
+1459.0
+ 20
+584.0
+ 10
+1389.0
+ 20
+584.0
+ 42
+1.0
   0
 CIRCLE
   5
@@ -3517,9 +3383,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-656.0
+1618.0
  20
-358.0
+384.0
  30
 0.0
  40
@@ -3537,15 +3403,15 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-756.0
+1618.0
  20
-358.0
+484.0
  30
 0.0
  40
 2.25
   0
-TEXT
+CIRCLE
   5
 6A
 330
@@ -3553,29 +3419,19 @@ TEXT
 100
 AcDbEntity
   8
-LABEL
+DRILL_4.5MM_THROUGH
 100
-AcDbText
+AcDbCircle
  10
-436.0
+1618.0
  20
-372.0
+584.0
  30
 0.0
  40
-11.0
-  1
-A
- 11
-436.0
- 21
-372.0
- 31
-0.0
-100
-AcDbText
+2.25
   0
-LWPOLYLINE
+CIRCLE
   5
 6B
 330
@@ -3583,31 +3439,19 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-CUT_OUTLINE
+DRILL_4.5MM_THROUGH
 100
-AcDbPolyline
- 90
-4
- 70
-1
+AcDbCircle
  10
-824.0
+1230.0
  20
-352.0
- 10
-1224.0
- 20
-352.0
- 10
-1224.0
- 20
-632.0
- 10
-824.0
- 20
-632.0
+374.0
+ 30
+0.0
+ 40
+2.25
   0
-LWPOLYLINE
+CIRCLE
   5
 6C
 330
@@ -3615,33 +3459,17 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-CUT_OUTLINE
+DRILL_4.5MM_THROUGH
 100
-AcDbPolyline
- 90
-4
- 70
-1
+AcDbCircle
  10
-989.0
+1230.0
  20
-562.0
- 10
-1059.0
- 20
-562.0
- 42
-1.0
- 10
-1059.0
- 20
-592.0
- 10
-989.0
- 20
-592.0
- 42
-1.0
+444.0
+ 30
+0.0
+ 40
+2.25
   0
 CIRCLE
   5
@@ -3655,9 +3483,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1218.0
+1230.0
  20
-392.0
+514.0
  30
 0.0
  40
@@ -3675,9 +3503,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1218.0
+1230.0
  20
-492.0
+587.0
  30
 0.0
  40
@@ -3695,9 +3523,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1218.0
+1230.0
  20
-592.0
+611.0
  30
 0.0
  40
@@ -3715,9 +3543,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-830.0
+1284.0
  20
-382.0
+350.0
  30
 0.0
  40
@@ -3735,9 +3563,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-830.0
+1384.0
  20
-452.0
+350.0
  30
 0.0
  40
@@ -3755,9 +3583,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-830.0
+1464.0
  20
-522.0
+350.0
  30
 0.0
  40
@@ -3775,15 +3603,15 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-830.0
+1564.0
  20
-602.0
+350.0
  30
 0.0
  40
 2.25
   0
-CIRCLE
+LWPOLYLINE
   5
 74
 330
@@ -3791,17 +3619,29 @@ CIRCLE
 100
 AcDbEntity
   8
-DRILL_4.5MM_THROUGH
+CUT_OUTLINE
 100
-AcDbCircle
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-830.0
+1632.0
  20
-622.0
- 30
-0.0
- 40
-2.25
+344.0
+ 10
+1968.0
+ 20
+344.0
+ 10
+1968.0
+ 20
+624.0
+ 10
+1632.0
+ 20
+624.0
   0
 CIRCLE
   5
@@ -3815,9 +3655,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-884.0
+1700.0
  20
-358.0
+350.0
  30
 0.0
  40
@@ -3835,9 +3675,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-984.0
+1800.0
  20
-358.0
+350.0
  30
 0.0
  40
@@ -3855,17 +3695,85 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1064.0
+1900.0
  20
-358.0
+350.0
  30
 0.0
  40
 2.25
   0
-CIRCLE
+LWPOLYLINE
   5
 78
+330
+17
+100
+AcDbEntity
+  8
+CUT_OUTLINE
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0.0
+ 20
+632.0
+ 10
+400.0
+ 20
+632.0
+ 10
+400.0
+ 20
+912.0
+ 10
+0.0
+ 20
+912.0
+  0
+LWPOLYLINE
+  5
+79
+330
+17
+100
+AcDbEntity
+  8
+CUT_OUTLINE
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+165.0
+ 20
+842.0
+ 10
+235.0
+ 20
+842.0
+ 42
+1.0
+ 10
+235.0
+ 20
+872.0
+ 10
+165.0
+ 20
+872.0
+ 42
+1.0
+  0
+CIRCLE
+  5
+7A
 330
 17
 100
@@ -3875,77 +3783,15 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1164.0
+394.0
  20
-358.0
+672.0
  30
 0.0
  40
 2.25
   0
-TEXT
-  5
-79
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
- 10
-844.0
- 20
-372.0
- 30
-0.0
- 40
-11.0
-  1
-A
- 11
-844.0
- 21
-372.0
- 31
-0.0
-100
-AcDbText
-  0
-LWPOLYLINE
-  5
-7A
-330
-17
-100
-AcDbEntity
-  8
-CUT_OUTLINE
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-1232.0
- 20
-352.0
- 10
-1632.0
- 20
-352.0
- 10
-1632.0
- 20
-632.0
- 10
-1232.0
- 20
-632.0
-  0
-LWPOLYLINE
+CIRCLE
   5
 7B
 330
@@ -3953,33 +3799,17 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-CUT_OUTLINE
+DRILL_4.5MM_THROUGH
 100
-AcDbPolyline
- 90
-4
- 70
-1
+AcDbCircle
  10
-1397.0
+394.0
  20
-562.0
- 10
-1467.0
- 20
-562.0
- 42
-1.0
- 10
-1467.0
- 20
-592.0
- 10
-1397.0
- 20
-592.0
- 42
-1.0
+772.0
+ 30
+0.0
+ 40
+2.25
   0
 CIRCLE
   5
@@ -3993,9 +3823,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1626.0
+394.0
  20
-392.0
+872.0
  30
 0.0
  40
@@ -4013,9 +3843,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1626.0
+6.0
  20
-492.0
+662.0
  30
 0.0
  40
@@ -4033,9 +3863,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1626.0
+6.0
  20
-592.0
+732.0
  30
 0.0
  40
@@ -4053,9 +3883,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1238.0
+6.0
  20
-382.0
+802.0
  30
 0.0
  40
@@ -4073,9 +3903,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1238.0
+6.0
  20
-452.0
+875.0
  30
 0.0
  40
@@ -4093,9 +3923,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1238.0
+6.0
  20
-522.0
+899.0
  30
 0.0
  40
@@ -4113,9 +3943,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1238.0
+60.0
  20
-602.0
+638.0
  30
 0.0
  40
@@ -4133,9 +3963,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1238.0
+160.0
  20
-622.0
+638.0
  30
 0.0
  40
@@ -4153,9 +3983,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1292.0
+240.0
  20
-358.0
+638.0
  30
 0.0
  40
@@ -4173,15 +4003,15 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1392.0
+340.0
  20
-358.0
+638.0
  30
 0.0
  40
 2.25
   0
-CIRCLE
+LWPOLYLINE
   5
 86
 330
@@ -4189,19 +4019,31 @@ CIRCLE
 100
 AcDbEntity
   8
-DRILL_4.5MM_THROUGH
+CUT_OUTLINE
 100
-AcDbCircle
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-1472.0
+408.0
  20
-358.0
- 30
-0.0
- 40
-2.25
+632.0
+ 10
+808.0
+ 20
+632.0
+ 10
+808.0
+ 20
+912.0
+ 10
+408.0
+ 20
+912.0
   0
-CIRCLE
+LWPOLYLINE
   5
 87
 330
@@ -4209,19 +4051,35 @@ CIRCLE
 100
 AcDbEntity
   8
-DRILL_4.5MM_THROUGH
+CUT_OUTLINE
 100
-AcDbCircle
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-1572.0
+573.0
  20
-358.0
- 30
-0.0
- 40
-2.25
+842.0
+ 10
+643.0
+ 20
+842.0
+ 42
+1.0
+ 10
+643.0
+ 20
+872.0
+ 10
+573.0
+ 20
+872.0
+ 42
+1.0
   0
-TEXT
+CIRCLE
   5
 88
 330
@@ -4229,29 +4087,19 @@ TEXT
 100
 AcDbEntity
   8
-LABEL
+DRILL_4.5MM_THROUGH
 100
-AcDbText
+AcDbCircle
  10
-1252.0
+802.0
  20
-372.0
+672.0
  30
 0.0
  40
-11.0
-  1
-A
- 11
-1252.0
- 21
-372.0
- 31
-0.0
-100
-AcDbText
+2.25
   0
-LWPOLYLINE
+CIRCLE
   5
 89
 330
@@ -4259,31 +4107,19 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-CUT_OUTLINE
+DRILL_4.5MM_THROUGH
 100
-AcDbPolyline
- 90
-4
- 70
-1
+AcDbCircle
  10
-1640.0
+802.0
  20
-352.0
- 10
-2040.0
- 20
-352.0
- 10
-2040.0
- 20
-632.0
- 10
-1640.0
- 20
-632.0
+772.0
+ 30
+0.0
+ 40
+2.25
   0
-LWPOLYLINE
+CIRCLE
   5
 8A
 330
@@ -4291,33 +4127,17 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-CUT_OUTLINE
+DRILL_4.5MM_THROUGH
 100
-AcDbPolyline
- 90
-4
- 70
-1
+AcDbCircle
  10
-1805.0
+802.0
  20
-562.0
- 10
-1875.0
- 20
-562.0
- 42
-1.0
- 10
-1875.0
- 20
-592.0
- 10
-1805.0
- 20
-592.0
- 42
-1.0
+872.0
+ 30
+0.0
+ 40
+2.25
   0
 CIRCLE
   5
@@ -4331,9 +4151,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-2034.0
+414.0
  20
-392.0
+662.0
  30
 0.0
  40
@@ -4351,9 +4171,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-2034.0
+414.0
  20
-492.0
+732.0
  30
 0.0
  40
@@ -4371,9 +4191,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-2034.0
+414.0
  20
-592.0
+802.0
  30
 0.0
  40
@@ -4391,9 +4211,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1646.0
+414.0
  20
-382.0
+875.0
  30
 0.0
  40
@@ -4411,9 +4231,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1646.0
+414.0
  20
-452.0
+899.0
  30
 0.0
  40
@@ -4431,9 +4251,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1646.0
+468.0
  20
-522.0
+638.0
  30
 0.0
  40
@@ -4451,9 +4271,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1646.0
+568.0
  20
-602.0
+638.0
  30
 0.0
  40
@@ -4471,9 +4291,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1646.0
+648.0
  20
-622.0
+638.0
  30
 0.0
  40
@@ -4491,107 +4311,17 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1700.0
+748.0
  20
-358.0
+638.0
  30
 0.0
  40
 2.25
-  0
-CIRCLE
-  5
-94
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1800.0
- 20
-358.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-95
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1880.0
- 20
-358.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-96
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1980.0
- 20
-358.0
- 30
-0.0
- 40
-2.25
-  0
-TEXT
-  5
-97
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
- 10
-1660.0
- 20
-372.0
- 30
-0.0
- 40
-11.0
-  1
-A
- 11
-1660.0
- 21
-372.0
- 31
-0.0
-100
-AcDbText
   0
 LWPOLYLINE
   5
-98
+94
 330
 17
 100
@@ -4605,21 +4335,117 @@ AcDbPolyline
  70
 1
  10
-2048.0
- 20
-352.0
- 10
-2384.0
- 20
-352.0
- 10
-2384.0
+816.0
  20
 632.0
  10
-2048.0
+1216.0
  20
 632.0
+ 10
+1216.0
+ 20
+912.0
+ 10
+816.0
+ 20
+912.0
+  0
+LWPOLYLINE
+  5
+95
+330
+17
+100
+AcDbEntity
+  8
+CUT_OUTLINE
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+981.0
+ 20
+842.0
+ 10
+1051.0
+ 20
+842.0
+ 42
+1.0
+ 10
+1051.0
+ 20
+872.0
+ 10
+981.0
+ 20
+872.0
+ 42
+1.0
+  0
+CIRCLE
+  5
+96
+330
+17
+100
+AcDbEntity
+  8
+DRILL_4.5MM_THROUGH
+100
+AcDbCircle
+ 10
+1210.0
+ 20
+672.0
+ 30
+0.0
+ 40
+2.25
+  0
+CIRCLE
+  5
+97
+330
+17
+100
+AcDbEntity
+  8
+DRILL_4.5MM_THROUGH
+100
+AcDbCircle
+ 10
+1210.0
+ 20
+772.0
+ 30
+0.0
+ 40
+2.25
+  0
+CIRCLE
+  5
+98
+330
+17
+100
+AcDbEntity
+  8
+DRILL_4.5MM_THROUGH
+100
+AcDbCircle
+ 10
+1210.0
+ 20
+872.0
+ 30
+0.0
+ 40
+2.25
   0
 CIRCLE
   5
@@ -4633,9 +4459,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-2116.0
+822.0
  20
-358.0
+662.0
  30
 0.0
  40
@@ -4653,9 +4479,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-2216.0
+822.0
  20
-358.0
+732.0
  30
 0.0
  40
@@ -4673,15 +4499,15 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-2316.0
+822.0
  20
-358.0
+802.0
  30
 0.0
  40
 2.25
   0
-TEXT
+CIRCLE
   5
 9C
 330
@@ -4689,29 +4515,19 @@ TEXT
 100
 AcDbEntity
   8
-LABEL
+DRILL_4.5MM_THROUGH
 100
-AcDbText
+AcDbCircle
  10
-2068.0
+822.0
  20
-372.0
+875.0
  30
 0.0
  40
-11.0
-  1
-B
- 11
-2068.0
- 21
-372.0
- 31
-0.0
-100
-AcDbText
+2.25
   0
-LWPOLYLINE
+CIRCLE
   5
 9D
 330
@@ -4719,31 +4535,19 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-CUT_OUTLINE
+DRILL_4.5MM_THROUGH
 100
-AcDbPolyline
- 90
-4
- 70
-1
+AcDbCircle
  10
-8.0
+822.0
  20
-640.0
- 10
-408.0
- 20
-640.0
- 10
-408.0
- 20
-920.0
- 10
-8.0
- 20
-920.0
+899.0
+ 30
+0.0
+ 40
+2.25
   0
-LWPOLYLINE
+CIRCLE
   5
 9E
 330
@@ -4751,33 +4555,17 @@ LWPOLYLINE
 100
 AcDbEntity
   8
-CUT_OUTLINE
+DRILL_4.5MM_THROUGH
 100
-AcDbPolyline
- 90
-4
- 70
-1
+AcDbCircle
  10
-173.0
+876.0
  20
-850.0
- 10
-243.0
- 20
-850.0
- 42
-1.0
- 10
-243.0
- 20
-880.0
- 10
-173.0
- 20
-880.0
- 42
-1.0
+638.0
+ 30
+0.0
+ 40
+2.25
   0
 CIRCLE
   5
@@ -4791,9 +4579,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-402.0
+976.0
  20
-680.0
+638.0
  30
 0.0
  40
@@ -4811,9 +4599,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-402.0
+1056.0
  20
-780.0
+638.0
  30
 0.0
  40
@@ -4831,15 +4619,15 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-402.0
+1156.0
  20
-880.0
+638.0
  30
 0.0
  40
 2.25
   0
-CIRCLE
+LWPOLYLINE
   5
 A2
 330
@@ -4847,19 +4635,31 @@ A2
 100
 AcDbEntity
   8
-DRILL_4.5MM_THROUGH
+CUT_OUTLINE
 100
-AcDbCircle
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-14.0
+1224.0
  20
-670.0
- 30
-0.0
- 40
-2.25
+632.0
+ 10
+1624.0
+ 20
+632.0
+ 10
+1624.0
+ 20
+912.0
+ 10
+1224.0
+ 20
+912.0
   0
-CIRCLE
+LWPOLYLINE
   5
 A3
 330
@@ -4867,17 +4667,33 @@ A3
 100
 AcDbEntity
   8
-DRILL_4.5MM_THROUGH
+CUT_OUTLINE
 100
-AcDbCircle
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-14.0
+1389.0
  20
-740.0
- 30
-0.0
- 40
-2.25
+842.0
+ 10
+1459.0
+ 20
+842.0
+ 42
+1.0
+ 10
+1459.0
+ 20
+872.0
+ 10
+1389.0
+ 20
+872.0
+ 42
+1.0
   0
 CIRCLE
   5
@@ -4891,9 +4707,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-14.0
+1618.0
  20
-810.0
+672.0
  30
 0.0
  40
@@ -4911,9 +4727,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-14.0
+1618.0
  20
-890.0
+772.0
  30
 0.0
  40
@@ -4931,9 +4747,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-14.0
+1618.0
  20
-910.0
+872.0
  30
 0.0
  40
@@ -4951,9 +4767,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-68.0
+1230.0
  20
-646.0
+662.0
  30
 0.0
  40
@@ -4971,9 +4787,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-168.0
+1230.0
  20
-646.0
+732.0
  30
 0.0
  40
@@ -4991,9 +4807,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-248.0
+1230.0
  20
-646.0
+802.0
  30
 0.0
  40
@@ -5011,15 +4827,15 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-348.0
+1230.0
  20
-646.0
+875.0
  30
 0.0
  40
 2.25
   0
-TEXT
+CIRCLE
   5
 AB
 330
@@ -5027,29 +4843,19 @@ AB
 100
 AcDbEntity
   8
-LABEL
+DRILL_4.5MM_THROUGH
 100
-AcDbText
+AcDbCircle
  10
-28.0
+1230.0
  20
-660.0
+899.0
  30
 0.0
  40
-11.0
-  1
-A
- 11
-28.0
- 21
-660.0
- 31
-0.0
-100
-AcDbText
+2.25
   0
-LWPOLYLINE
+CIRCLE
   5
 AC
 330
@@ -5057,31 +4863,19 @@ AC
 100
 AcDbEntity
   8
-CUT_OUTLINE
+DRILL_4.5MM_THROUGH
 100
-AcDbPolyline
- 90
-4
- 70
-1
+AcDbCircle
  10
-416.0
+1284.0
  20
-640.0
- 10
-816.0
- 20
-640.0
- 10
-816.0
- 20
-920.0
- 10
-416.0
- 20
-920.0
+638.0
+ 30
+0.0
+ 40
+2.25
   0
-LWPOLYLINE
+CIRCLE
   5
 AD
 330
@@ -5089,33 +4883,17 @@ AD
 100
 AcDbEntity
   8
-CUT_OUTLINE
+DRILL_4.5MM_THROUGH
 100
-AcDbPolyline
- 90
-4
- 70
-1
+AcDbCircle
  10
-581.0
+1384.0
  20
-850.0
- 10
-651.0
- 20
-850.0
- 42
-1.0
- 10
-651.0
- 20
-880.0
- 10
-581.0
- 20
-880.0
- 42
-1.0
+638.0
+ 30
+0.0
+ 40
+2.25
   0
 CIRCLE
   5
@@ -5129,9 +4907,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-810.0
+1464.0
  20
-680.0
+638.0
  30
 0.0
  40
@@ -5149,15 +4927,15 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-810.0
+1564.0
  20
-780.0
+638.0
  30
 0.0
  40
 2.25
   0
-CIRCLE
+LWPOLYLINE
   5
 B0
 330
@@ -5165,17 +4943,29 @@ B0
 100
 AcDbEntity
   8
-DRILL_4.5MM_THROUGH
+CUT_OUTLINE
 100
-AcDbCircle
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-810.0
+1632.0
  20
-880.0
- 30
-0.0
- 40
-2.25
+632.0
+ 10
+1968.0
+ 20
+632.0
+ 10
+1968.0
+ 20
+912.0
+ 10
+1632.0
+ 20
+912.0
   0
 CIRCLE
   5
@@ -5189,9 +4979,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-422.0
+1700.0
  20
-670.0
+638.0
  30
 0.0
  40
@@ -5209,9 +4999,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-422.0
+1800.0
  20
-740.0
+638.0
  30
 0.0
  40
@@ -5229,15 +5019,15 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-422.0
+1900.0
  20
-810.0
+638.0
  30
 0.0
  40
 2.25
   0
-CIRCLE
+LWPOLYLINE
   5
 B4
 330
@@ -5245,17 +5035,29 @@ B4
 100
 AcDbEntity
   8
-DRILL_4.5MM_THROUGH
+CUT_OUTLINE
 100
-AcDbCircle
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-422.0
- 20
-890.0
- 30
 0.0
- 40
-2.25
+ 20
+920.0
+ 10
+336.0
+ 20
+920.0
+ 10
+336.0
+ 20
+1200.0
+ 10
+0.0
+ 20
+1200.0
   0
 CIRCLE
   5
@@ -5269,9 +5071,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-422.0
+68.0
  20
-910.0
+926.0
  30
 0.0
  40
@@ -5289,9 +5091,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-476.0
+168.0
  20
-646.0
+926.0
  30
 0.0
  40
@@ -5309,87 +5111,17 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-576.0
+268.0
  20
-646.0
+926.0
  30
 0.0
  40
 2.25
-  0
-CIRCLE
-  5
-B8
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-656.0
- 20
-646.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-B9
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-756.0
- 20
-646.0
- 30
-0.0
- 40
-2.25
-  0
-TEXT
-  5
-BA
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
- 10
-436.0
- 20
-660.0
- 30
-0.0
- 40
-11.0
-  1
-A
- 11
-436.0
- 21
-660.0
- 31
-0.0
-100
-AcDbText
   0
 LWPOLYLINE
   5
-BB
+B8
 330
 17
 100
@@ -5403,21 +5135,81 @@ AcDbPolyline
  70
 1
  10
-824.0
- 20
-640.0
- 10
-1224.0
- 20
-640.0
- 10
-1224.0
+344.0
  20
 920.0
  10
-824.0
+680.0
  20
 920.0
+ 10
+680.0
+ 20
+1200.0
+ 10
+344.0
+ 20
+1200.0
+  0
+CIRCLE
+  5
+B9
+330
+17
+100
+AcDbEntity
+  8
+DRILL_4.5MM_THROUGH
+100
+AcDbCircle
+ 10
+412.0
+ 20
+926.0
+ 30
+0.0
+ 40
+2.25
+  0
+CIRCLE
+  5
+BA
+330
+17
+100
+AcDbEntity
+  8
+DRILL_4.5MM_THROUGH
+100
+AcDbCircle
+ 10
+512.0
+ 20
+926.0
+ 30
+0.0
+ 40
+2.25
+  0
+CIRCLE
+  5
+BB
+330
+17
+100
+AcDbEntity
+  8
+DRILL_4.5MM_THROUGH
+100
+AcDbCircle
+ 10
+612.0
+ 20
+926.0
+ 30
+0.0
+ 40
+2.25
   0
 LWPOLYLINE
   5
@@ -5435,25 +5227,21 @@ AcDbPolyline
  70
 1
  10
-989.0
+688.0
  20
-850.0
+920.0
  10
-1059.0
+1024.0
  20
-850.0
- 42
-1.0
+920.0
  10
-1059.0
+1024.0
  20
-880.0
+1120.0
  10
-989.0
+688.0
  20
-880.0
- 42
-1.0
+1120.0
   0
 CIRCLE
   5
@@ -5467,9 +5255,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1218.0
+756.0
  20
-680.0
+926.0
  30
 0.0
  40
@@ -5487,9 +5275,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1218.0
+856.0
  20
-780.0
+926.0
  30
 0.0
  40
@@ -5507,15 +5295,15 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1218.0
+956.0
  20
-880.0
+926.0
  30
 0.0
  40
 2.25
   0
-CIRCLE
+LWPOLYLINE
   5
 C0
 330
@@ -5523,19 +5311,31 @@ C0
 100
 AcDbEntity
   8
-DRILL_4.5MM_THROUGH
+CUT_OUTLINE
 100
-AcDbCircle
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-830.0
+688.0
  20
-670.0
- 30
-0.0
- 40
-2.25
+1128.0
+ 10
+1024.0
+ 20
+1128.0
+ 10
+1024.0
+ 20
+1178.0
+ 10
+688.0
+ 20
+1178.0
   0
-CIRCLE
+LWPOLYLINE
   5
 C1
 330
@@ -5543,17 +5343,29 @@ C1
 100
 AcDbEntity
   8
-DRILL_4.5MM_THROUGH
+CUT_OUTLINE
 100
-AcDbCircle
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-830.0
+1032.0
  20
-740.0
- 30
-0.0
- 40
-2.25
+920.0
+ 10
+1368.0
+ 20
+920.0
+ 10
+1368.0
+ 20
+1120.0
+ 10
+1032.0
+ 20
+1120.0
   0
 CIRCLE
   5
@@ -5567,9 +5379,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-830.0
+1100.0
  20
-810.0
+926.0
  30
 0.0
  40
@@ -5587,9 +5399,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-830.0
+1200.0
  20
-890.0
+926.0
  30
 0.0
  40
@@ -5607,15 +5419,15 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-830.0
+1300.0
  20
-910.0
+926.0
  30
 0.0
  40
 2.25
   0
-CIRCLE
+LWPOLYLINE
   5
 C5
 330
@@ -5623,19 +5435,31 @@ C5
 100
 AcDbEntity
   8
-DRILL_4.5MM_THROUGH
+CUT_OUTLINE
 100
-AcDbCircle
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-884.0
+1032.0
  20
-646.0
- 30
-0.0
- 40
-2.25
+1128.0
+ 10
+1368.0
+ 20
+1128.0
+ 10
+1368.0
+ 20
+1178.0
+ 10
+1032.0
+ 20
+1178.0
   0
-CIRCLE
+LWPOLYLINE
   5
 C6
 330
@@ -5643,17 +5467,29 @@ C6
 100
 AcDbEntity
   8
-DRILL_4.5MM_THROUGH
+CUT_OUTLINE
 100
-AcDbCircle
+AcDbPolyline
+ 90
+4
+ 70
+1
  10
-984.0
+1376.0
  20
-646.0
- 30
-0.0
- 40
-2.25
+920.0
+ 10
+1712.0
+ 20
+920.0
+ 10
+1712.0
+ 20
+1120.0
+ 10
+1376.0
+ 20
+1120.0
   0
 CIRCLE
   5
@@ -5667,9 +5503,9 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1064.0
+1444.0
  20
-646.0
+926.0
  30
 0.0
  40
@@ -5687,15 +5523,15 @@ DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1164.0
+1544.0
  20
-646.0
+926.0
  30
 0.0
  40
 2.25
   0
-TEXT
+CIRCLE
   5
 C9
 330
@@ -5703,1865 +5539,17 @@ C9
 100
 AcDbEntity
   8
-LABEL
-100
-AcDbText
- 10
-844.0
- 20
-660.0
- 30
-0.0
- 40
-11.0
-  1
-A
- 11
-844.0
- 21
-660.0
- 31
-0.0
-100
-AcDbText
-  0
-LWPOLYLINE
-  5
-CA
-330
-17
-100
-AcDbEntity
-  8
-CUT_OUTLINE
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-1232.0
- 20
-640.0
- 10
-1632.0
- 20
-640.0
- 10
-1632.0
- 20
-920.0
- 10
-1232.0
- 20
-920.0
-  0
-LWPOLYLINE
-  5
-CB
-330
-17
-100
-AcDbEntity
-  8
-CUT_OUTLINE
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-1397.0
- 20
-850.0
- 10
-1467.0
- 20
-850.0
- 42
-1.0
- 10
-1467.0
- 20
-880.0
- 10
-1397.0
- 20
-880.0
- 42
-1.0
-  0
-CIRCLE
-  5
-CC
-330
-17
-100
-AcDbEntity
-  8
 DRILL_4.5MM_THROUGH
 100
 AcDbCircle
  10
-1626.0
+1644.0
  20
-680.0
+926.0
  30
 0.0
  40
 2.25
-  0
-CIRCLE
-  5
-CD
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1626.0
- 20
-780.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-CE
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1626.0
- 20
-880.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-CF
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1238.0
- 20
-670.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-D0
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1238.0
- 20
-740.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-D1
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1238.0
- 20
-810.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-D2
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1238.0
- 20
-890.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-D3
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1238.0
- 20
-910.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-D4
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1292.0
- 20
-646.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-D5
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1392.0
- 20
-646.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-D6
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1472.0
- 20
-646.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-D7
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1572.0
- 20
-646.0
- 30
-0.0
- 40
-2.25
-  0
-TEXT
-  5
-D8
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
- 10
-1252.0
- 20
-660.0
- 30
-0.0
- 40
-11.0
-  1
-A
- 11
-1252.0
- 21
-660.0
- 31
-0.0
-100
-AcDbText
-  0
-LWPOLYLINE
-  5
-D9
-330
-17
-100
-AcDbEntity
-  8
-CUT_OUTLINE
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-1640.0
- 20
-640.0
- 10
-2040.0
- 20
-640.0
- 10
-2040.0
- 20
-920.0
- 10
-1640.0
- 20
-920.0
-  0
-LWPOLYLINE
-  5
-DA
-330
-17
-100
-AcDbEntity
-  8
-CUT_OUTLINE
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-1805.0
- 20
-850.0
- 10
-1875.0
- 20
-850.0
- 42
-1.0
- 10
-1875.0
- 20
-880.0
- 10
-1805.0
- 20
-880.0
- 42
-1.0
-  0
-CIRCLE
-  5
-DB
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-2034.0
- 20
-680.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-DC
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-2034.0
- 20
-780.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-DD
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-2034.0
- 20
-880.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-DE
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1646.0
- 20
-670.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-DF
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1646.0
- 20
-740.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-E0
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1646.0
- 20
-810.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-E1
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1646.0
- 20
-890.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-E2
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1646.0
- 20
-910.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-E3
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1700.0
- 20
-646.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-E4
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1800.0
- 20
-646.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-E5
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1880.0
- 20
-646.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-E6
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1980.0
- 20
-646.0
- 30
-0.0
- 40
-2.25
-  0
-TEXT
-  5
-E7
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
- 10
-1660.0
- 20
-660.0
- 30
-0.0
- 40
-11.0
-  1
-A
- 11
-1660.0
- 21
-660.0
- 31
-0.0
-100
-AcDbText
-  0
-LWPOLYLINE
-  5
-E8
-330
-17
-100
-AcDbEntity
-  8
-CUT_OUTLINE
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-2048.0
- 20
-640.0
- 10
-2384.0
- 20
-640.0
- 10
-2384.0
- 20
-920.0
- 10
-2048.0
- 20
-920.0
-  0
-CIRCLE
-  5
-E9
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-2116.0
- 20
-646.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-EA
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-2216.0
- 20
-646.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-EB
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-2316.0
- 20
-646.0
- 30
-0.0
- 40
-2.25
-  0
-TEXT
-  5
-EC
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
- 10
-2068.0
- 20
-660.0
- 30
-0.0
- 40
-11.0
-  1
-B
- 11
-2068.0
- 21
-660.0
- 31
-0.0
-100
-AcDbText
-  0
-LWPOLYLINE
-  5
-ED
-330
-17
-100
-AcDbEntity
-  8
-CUT_OUTLINE
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-8.0
- 20
-928.0
- 10
-344.0
- 20
-928.0
- 10
-344.0
- 20
-1208.0
- 10
-8.0
- 20
-1208.0
-  0
-CIRCLE
-  5
-EE
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-76.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-EF
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-176.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-F0
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-276.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-TEXT
-  5
-F1
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
- 10
-28.0
- 20
-948.0
- 30
-0.0
- 40
-11.0
-  1
-B
- 11
-28.0
- 21
-948.0
- 31
-0.0
-100
-AcDbText
-  0
-LWPOLYLINE
-  5
-F2
-330
-17
-100
-AcDbEntity
-  8
-CUT_OUTLINE
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-352.0
- 20
-928.0
- 10
-688.0
- 20
-928.0
- 10
-688.0
- 20
-1208.0
- 10
-352.0
- 20
-1208.0
-  0
-CIRCLE
-  5
-F3
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-420.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-F4
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-520.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-F5
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-620.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-TEXT
-  5
-F6
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
- 10
-372.0
- 20
-948.0
- 30
-0.0
- 40
-11.0
-  1
-B
- 11
-372.0
- 21
-948.0
- 31
-0.0
-100
-AcDbText
-  0
-LWPOLYLINE
-  5
-F7
-330
-17
-100
-AcDbEntity
-  8
-CUT_OUTLINE
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-696.0
- 20
-928.0
- 10
-1032.0
- 20
-928.0
- 10
-1032.0
- 20
-1208.0
- 10
-696.0
- 20
-1208.0
-  0
-CIRCLE
-  5
-F8
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-764.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-F9
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-864.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-FA
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-964.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-TEXT
-  5
-FB
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
- 10
-716.0
- 20
-948.0
- 30
-0.0
- 40
-11.0
-  1
-B
- 11
-716.0
- 21
-948.0
- 31
-0.0
-100
-AcDbText
-  0
-LWPOLYLINE
-  5
-FC
-330
-17
-100
-AcDbEntity
-  8
-CUT_OUTLINE
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-1040.0
- 20
-928.0
- 10
-1376.0
- 20
-928.0
- 10
-1376.0
- 20
-1128.0
- 10
-1040.0
- 20
-1128.0
-  0
-CIRCLE
-  5
-FD
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1108.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-FE
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1208.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-FF
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1308.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-TEXT
-  5
-100
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
- 10
-1060.0
- 20
-948.0
- 30
-0.0
- 40
-11.0
-  1
-C
- 11
-1060.0
- 21
-948.0
- 31
-0.0
-100
-AcDbText
-  0
-LWPOLYLINE
-  5
-101
-330
-17
-100
-AcDbEntity
-  8
-CUT_OUTLINE
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-1040.0
- 20
-1136.0
- 10
-1376.0
- 20
-1136.0
- 10
-1376.0
- 20
-1176.0
- 10
-1040.0
- 20
-1176.0
-  0
-TEXT
-  5
-102
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
- 10
-1060.0
- 20
-1156.0
- 30
-0.0
- 40
-11.0
-  1
-D
- 11
-1060.0
- 21
-1156.0
- 31
-0.0
-100
-AcDbText
-  0
-LWPOLYLINE
-  5
-103
-330
-17
-100
-AcDbEntity
-  8
-CUT_OUTLINE
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-1384.0
- 20
-928.0
- 10
-1720.0
- 20
-928.0
- 10
-1720.0
- 20
-1128.0
- 10
-1384.0
- 20
-1128.0
-  0
-CIRCLE
-  5
-104
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1452.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-105
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1552.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-106
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1652.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-TEXT
-  5
-107
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
- 10
-1404.0
- 20
-948.0
- 30
-0.0
- 40
-11.0
-  1
-C
- 11
-1404.0
- 21
-948.0
- 31
-0.0
-100
-AcDbText
-  0
-LWPOLYLINE
-  5
-108
-330
-17
-100
-AcDbEntity
-  8
-CUT_OUTLINE
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-1384.0
- 20
-1136.0
- 10
-1720.0
- 20
-1136.0
- 10
-1720.0
- 20
-1176.0
- 10
-1384.0
- 20
-1176.0
-  0
-TEXT
-  5
-109
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
- 10
-1404.0
- 20
-1156.0
- 30
-0.0
- 40
-11.0
-  1
-D
- 11
-1404.0
- 21
-1156.0
- 31
-0.0
-100
-AcDbText
-  0
-LWPOLYLINE
-  5
-10A
-330
-17
-100
-AcDbEntity
-  8
-CUT_OUTLINE
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-1728.0
- 20
-928.0
- 10
-2064.0
- 20
-928.0
- 10
-2064.0
- 20
-1128.0
- 10
-1728.0
- 20
-1128.0
-  0
-CIRCLE
-  5
-10B
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1796.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-10C
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1896.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-10D
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-1996.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-TEXT
-  5
-10E
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
- 10
-1748.0
- 20
-948.0
- 30
-0.0
- 40
-11.0
-  1
-C
- 11
-1748.0
- 21
-948.0
- 31
-0.0
-100
-AcDbText
-  0
-LWPOLYLINE
-  5
-10F
-330
-17
-100
-AcDbEntity
-  8
-CUT_OUTLINE
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-1728.0
- 20
-1136.0
- 10
-2064.0
- 20
-1136.0
- 10
-2064.0
- 20
-1176.0
- 10
-1728.0
- 20
-1176.0
-  0
-TEXT
-  5
-110
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
- 10
-1748.0
- 20
-1156.0
- 30
-0.0
- 40
-11.0
-  1
-D
- 11
-1748.0
- 21
-1156.0
- 31
-0.0
-100
-AcDbText
-  0
-LWPOLYLINE
-  5
-111
-330
-17
-100
-AcDbEntity
-  8
-CUT_OUTLINE
-100
-AcDbPolyline
- 90
-4
- 70
-1
- 10
-2072.0
- 20
-928.0
- 10
-2408.0
- 20
-928.0
- 10
-2408.0
- 20
-1128.0
- 10
-2072.0
- 20
-1128.0
-  0
-CIRCLE
-  5
-112
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-2140.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-113
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-2240.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-CIRCLE
-  5
-114
-330
-17
-100
-AcDbEntity
-  8
-DRILL_4.5MM_THROUGH
-100
-AcDbCircle
- 10
-2340.0
- 20
-934.0
- 30
-0.0
- 40
-2.25
-  0
-TEXT
-  5
-115
-330
-17
-100
-AcDbEntity
-  8
-LABEL
-100
-AcDbText
- 10
-2092.0
- 20
-948.0
- 30
-0.0
- 40
-11.0
-  1
-C
- 11
-2092.0
- 21
-948.0
- 31
-0.0
-100
-AcDbText
   0
 ENDSEC
   0
@@ -8553,7 +6541,7 @@ CREATED_BY_EZDXF
   3
 WRITTEN_BY_EZDXF
 350
-118
+CC
   0
 DICTIONARYVAR
   5
@@ -8565,11 +6553,11 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-19T05:21:14.124779+00:00
+1.4.5 @ 2026-12-19T21:18:59.309962+00:00
   0
 DICTIONARYVAR
   5
-118
+CC
 330
 2D
 100
@@ -8577,7 +6565,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-19T05:21:14.131722+00:00
+1.4.5 @ 2026-12-19T21:18:59.314279+00:00
   0
 ENDSEC
   0

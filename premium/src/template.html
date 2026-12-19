@@ -100,7 +100,7 @@ ul.kit{padding-left:20px;margin:10px 0}ul.kit li{margin:4px 0;max-width:68ch}
   <li><div><h3>Sand the inside faces</h3><p>Sand the inside faces to 180 grit now, while you can reach them. Keep glue areas clean and leave the edges for later.</p></div></li>
   <li><div><h3>Left side down, bottom in</h3><p>Lay side A flat, inside up. Brush PVA glue on the walls of its two mortises and press the bottom's tenons in. Use a glue with at least 10 minutes of open time, because the whole box goes together in one go.</p></div></li>
   <li><div><h3>Back and front panel</h3><p>Glue the finger cheeks and the bottom's end tenons, then slide the back (B) and front panel (C) down over the tenons and into side A's fingers.</p></div></li>
-  <li><div><h3>Top rail</h3><p>Glue the rail (D) into the notch at the top front of side A. Its single finger sits in line with the back's top finger.</p></div></li>
+  <li><div><h3>Top rail</h3><p>Glue the rail (D) into the notch at the top front of side A. Its two fingers sit in line with the back's fingers.</p></div></li>
   <li><div><h3>Second side on top and clamp</h3><p>Lower the other side (A) onto all the fingers and tenons at once and tap it down with a mallet over a scrap block. Clamp with two strap clamps, check that both diagonals match, and wipe glue off after about 20 minutes. Leave it for 24 hours.</p></div></li>
   <li><div><h3>Flush, round and oil</h3><p>Sand the proud fingers and tenon ends flush. Round the outside edges with a 2 mm radius and the hand slots and the front panel's top edge with 3 mm. Sand through 120, 180 and 240 grit, then wipe on two thin coats of hardwax oil and add four felt pads under the corners.</p></div></li>
 </ol>
@@ -110,15 +110,11 @@ ul.kit{padding-left:20px;margin:10px 0}ul.kit li{margin:4px 0;max-width:68ch}
 <div class="scroll"><table class="stack"><thead><tr><th>Part</th><th>Name</th><th>Qty</th><th>Size (mm)</th><th>Details</th></tr></thead><tbody>%%ROWS%%</tbody></table></div>
 <div class="parts">%%CARDS%%</div>
 
-<h2 id="sheet">A full 8 × 4 ft sheet: four crates and spares</h2>
-<p>To make several, one standard 2440 × 1220 mm sheet holds all the parts for four crates, plus two spare front panels and three spare top rails, with 10 mm gaps for a 6 mm bit. The parts cover about %%SHEETUSE%% of the sheet; a fifth crate doesn't fit.</p>
-<figure class="sheet"><img src="%%SHEETSVG%%" alt="Layout of an 8 by 4 foot sheet with all panels for four crates and five spare parts" loading="lazy"></figure>
-<ul class="kit">
-  <li><b>Crate parts:</b> 8 sides, 4 backs, 4 front panels, 4 top rails and 4 bottoms.</li>
-  <li><b>Spares:</b> one front panel and one top rail with the grain running the normal way, plus one front panel and two rails turned sideways to fill the gaps. The turned ones have the face grain running across, so they're backups if a part splits or chips.</li>
-  <li><b>Offcuts:</b> a 345 × 280 mm piece, a 122 × 200 mm piece and a 37 mm strip along one long edge.</li>
-</ul>
-<div class="row"><a class="dl" href="%%DL_SHEET%%" data-name="premium-crate-4x-8x4-sheet-6mm-bit.dxf">8 × 4 sheet DXF</a></div>
+<h2 id="sheet">Three crates in one cutting file</h2>
+<p>HyperFabs accepts drawings up to 2000 mm on a side, so this file nests every part for three crates into %%M3W%% × %%M3H%% mm, with 10 mm gaps for a 6 mm bit. It also fits on one standard 2440 × 1220 mm sheet. The parts fill about %%M3USE%% of the drawing; a fourth crate would push it past 2000 mm.</p>
+<figure class="sheet"><img src="%%SHEETSVG%%" alt="Layout of all panels for three crates in one drawing" loading="lazy"></figure>
+<p>Parts: 6 sides, 3 backs, 3 front panels, 3 top rails and 3 bottoms. Every part is between 50 mm and 500 mm, inside HyperFabs’ part size limits.</p>
+<div class="row"><a class="dl" href="%%DL_SHEET%%" data-name="premium-crate-3x-layout-6mm-bit.dxf">Three-crate layout DXF</a></div>
 
 <h2>Materials and finish</h2>
 <ul class="kit">
@@ -156,7 +152,7 @@ const STEPS = [
   {name:'Parts', show:['A1','A2','B','C','D','E'], add:[], exp:.7, text:'<b>Six panels.</b> Two sides (A), back (B), front panel (C), top rail (D) and bottom (E). Pull the slider to see how the fingers and tenons meet.'},
   {name:'1', show:['A1','E'], add:['E'], exp:.35, text:'<b>Left side down, bottom in.</b> Glue the two mortises in side A and press the bottom\u2019s tenons through.'},
   {name:'2', show:['A1','E','B','C'], add:['B','C'], exp:.35, text:'<b>Back and front panel.</b> Slide them over the bottom\u2019s end tenons and into side A\u2019s fingers.'},
-  {name:'3', show:['A1','E','B','C','D'], add:['D'], exp:.35, text:'<b>Top rail.</b> Its single finger locks into the notch at the top front of side A.'},
+  {name:'3', show:['A1','E','B','C','D'], add:['D'], exp:.35, text:'<b>Top rail.</b> Its two fingers lock into the notches at the top front of side A.'},
   {name:'4', show:['A1','E','B','C','D','A2'], add:['A2'], exp:.35, text:'<b>Second side on top.</b> Lower it onto every finger and tenon at once, tap it down, strap-clamp and check the diagonals.'},
   {name:'Done', show:['A1','A2','B','C','D','E'], add:[], exp:0, text:'<b>Flush, round and oil.</b> Sand the proud ends flush, round the edges and finish with hardwax oil.'},
 ];

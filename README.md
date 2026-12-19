@@ -9,8 +9,8 @@ An open-top crate for 12-inch LPs in 12 mm plywood, sized like a record-store cr
 
 There are two designs:
 
-- **Premium** ([`premium/`](premium)): 18 mm birch ply, finger-jointed corners, a bottom held by through-tenons, no screws. 3D page, cut list, an 8 × 4 ft sheet layout for 4 crates plus spares, DXF/STEP/STL and generator scripts.
-- **Original** (this folder): 12 mm ply with glued and screwed butt joints. 3D page [original.html](original.html), cut list [specs.html](specs.html), files in [`files/`](files), including an 8 × 4 ft sheet layout for 5 crates plus spare rails.
+- **Premium** ([`premium/`](premium)): 18 mm birch ply, finger-jointed corners, a bottom held by through-tenons, no screws. 3D page, cut list, a three-crate layout under 2000 mm, DXF/STEP/STL and generator scripts.
+- **Original** (this folder): 12 mm ply with glued and screwed butt joints. 3D page [original.html](original.html), cut list [specs.html](specs.html), files in [`files/`](files), including a four-crate layout that fits HyperFabs’ 2000 mm drawing limit.
 
 The sections below describe the original design.
 
@@ -29,7 +29,7 @@ The sections below describe the original design.
 | A · Side | 2 | 400 × 280 | 100 × 30 mm hand slot, centred, top 40 mm below the top edge |
 | B · Back | 1 | 336 × 280 | Between the sides, full height |
 | C · Front lower panel | 1 | 336 × 200 | Between the sides, on the floor line |
-| D · Front top rail | 1 | 336 × 40 | Flush with the top, 40 mm finger gap below |
+| D · Front top rail | 1 | 336 × 50 | Flush with the top, 30 mm finger gap below (50 mm is HyperFabs’ minimum part size) |
 | E · Bottom | 1 | 376 × 336 | Inside all four walls, flush with their bottom edges |
 | F · Feet (optional) | 4 | 40 × 40 | Rubber or felt pads |
 
@@ -39,7 +39,7 @@ Hardware: 30 countersunk wood screws 4 × 35 mm, PVA wood glue.
 
 | File | What it is |
 |---|---|
-| `files/vinyl-crate-5x-8x4-sheet.dxf` | Five crates and three spare rails on one 2440 × 1220 mm sheet, 8 mm gaps |
+| `files/vinyl-crate-4x-layout.dxf` | Four crates in one 1968 × 1200 mm drawing, 8 mm gaps |
 | `files/vinyl-crate-all-panels-layout.dxf` | All six panels nested on one 1176 × 636 mm sheet, for a CNC shop |
 | `files/vinyl-crate-{A,B,C,D,E}-*.dxf` | One DXF per panel |
 | `files/vinyl-crate.step` | Assembled crate with named parts (Fusion, FreeCAD, Onshape) |

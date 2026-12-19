@@ -32,11 +32,12 @@ PARTS = [
  ('A', 'Side', 2, 'Finger joints at both ends, 110 × 32 mm rounded hand slot, two mortises for the bottom'),
  ('B', 'Back', 1, 'Finger joints at both ends, two mortises for the bottom'),
  ('C', 'Front panel', 1, 'Finger joints at both ends, two mortises for the bottom'),
- ('D', 'Top rail', 1, 'One finger at each end, locks into the top of the sides'),
+ ('D', 'Top rail', 1, 'Two fingers at each end, locks into the top of the sides; 60 mm tall, above a 40 mm finger gap'),
  ('E', 'Bottom', 1, 'Eight through-tenons, one pair into each wall; sits 10 mm above the floor'),
 ]
 
 def build(mode):
+    m3 = json.load(open('/home/user/premium/multi3.json'))
     tpl = open('/home/user/premium/template.html').read()
     rows = ''.join(
         f'<tr><td><span class="ltr">{k}</span></td><td>{n}</td><td>{q}</td><td>{fmt(size[k][0])} × {fmt(size[k][1])}</td><td>{d}</td></tr>'
@@ -46,17 +47,17 @@ def build(mode):
     if mode == 'artifact':
         dl = {'step': 'dl/premium-crate-step.txt', 'stl': 'dl/premium-crate-stl.txt',
               'dxf': 'dl/premium-crate-all-panels-layout-dxf.txt', 'dxf6': 'dl/premium-crate-all-panels-layout-6mm-bit-dxf.txt',
-              'sheet': 'dl/premium-crate-4x-8x4-sheet-6mm-bit-dxf.txt', 'svg': 'premium-sheet.svg'}
+              'sheet': 'dl/premium-crate-3x-layout-6mm-bit-dxf.txt', 'svg': 'premium-3x-layout.svg'}
     else:
         dl = {'step': 'files/premium-crate.step', 'stl': 'files/premium-crate.stl',
               'dxf': 'files/premium-crate-all-panels-layout.dxf', 'dxf6': 'files/premium-crate-all-panels-layout-6mm-bit.dxf',
-              'sheet': 'files/premium-crate-4x-8x4-sheet-6mm-bit.dxf', 'svg': 'files/premium-crate-4x-8x4-sheet.svg'}
+              'sheet': 'files/premium-crate-3x-layout-6mm-bit.dxf', 'svg': 'files/premium-crate-3x-layout.svg'}
     rep = {
         '%%ROWS%%': rows, '%%CARDS%%': cards,
         '%%DL_STEP%%': dl['step'], '%%DL_STL%%': dl['stl'], '%%DL_DXF%%': dl['dxf'], '%%DL_DXF6%%': dl['dxf6'],
         '%%SHEET%%': f"{fmt(lay['W'])} × {fmt(lay['H'])}",
         '%%MODE%%': mode, '%%DL_SHEET%%': dl['sheet'], '%%SHEETSVG%%': dl['svg'],
-        '%%SHEETUSE%%': str(round(json.load(open('/home/user/premium/sheet8x4.json'))['use'])) + '%',
+        '%%M3W%%': str(m3['W']), '%%M3H%%': str(m3['H']), '%%M3USE%%': str(m3['use']) + '%',
     }
     for a, b in rep.items():
         tpl = tpl.replace(a, b)
@@ -76,8 +77,8 @@ if __name__ == '__main__':
     shutil.copy(f'{F}/premium-crate.stl', f'{art}/dl/premium-crate-stl.txt')
     shutil.copy(f'{F}/premium-crate-all-panels-layout.dxf', f'{art}/dl/premium-crate-all-panels-layout-dxf.txt')
     shutil.copy(f'{F}/premium-crate-all-panels-layout-6mm-bit.dxf', f'{art}/dl/premium-crate-all-panels-layout-6mm-bit-dxf.txt')
-    shutil.copy(f'{F}/premium-crate-4x-8x4-sheet-6mm-bit.dxf', f'{art}/dl/premium-crate-4x-8x4-sheet-6mm-bit-dxf.txt')
-    shutil.copy('/home/user/premium/premium-sheet.svg', f'{art}/premium-sheet.svg')
-    shutil.copy('/home/user/premium/premium-sheet.svg', f'{F}/premium-crate-4x-8x4-sheet.svg')
+    shutil.copy(f'{F}/premium-crate-3x-layout-6mm-bit.dxf', f'{art}/dl/premium-crate-3x-layout-6mm-bit-dxf.txt')
+    shutil.copy('/home/user/premium/premium-3x-layout.svg', f'{art}/premium-3x-layout.svg')
+    shutil.copy('/home/user/premium/premium-3x-layout.svg', f'{F}/premium-crate-3x-layout.svg')
     os.rmdir(f'{ROOT}/site')
     print('ok')
