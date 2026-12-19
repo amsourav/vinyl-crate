@@ -58,6 +58,7 @@ th{font-size:13px;color:var(--mute);font-weight:500}
 .pc figcaption span{color:var(--mute)}
 ul.kit{padding-left:20px;margin:10px 0}ul.kit li{margin:4px 0;max-width:68ch}
 .note{font-size:14px;color:var(--mute)}
+.sheet{margin:14px 0;background:#fbfaf7;border-radius:12px;padding:10px;overflow-x:auto}.sheet img{display:block;width:100%;min-width:640px;height:auto}
 #dlnote{font-size:14px;color:var(--mute)}
 .scroll{overflow-x:auto}
 @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-size:13px}.stack td:empty{display:none}}
@@ -104,10 +105,20 @@ ul.kit{padding-left:20px;margin:10px 0}ul.kit li{margin:4px 0;max-width:68ch}
   <li><div><h3>Flush, round and oil</h3><p>Sand the proud fingers and tenon ends flush. Round the outside edges with a 2 mm radius and the hand slots and the front panel's top edge with 3 mm. Sand through 120, 180 and 240 grit, then wipe on two thin coats of hardwax oil and add four felt pads under the corners.</p></div></li>
 </ol>
 
-<h2>Cut list</h2>
+<h2 id="cut-list">Cut list</h2>
 <p>Sizes are the cut sizes, including the 0.5 mm that the fingers and tenons stand proud. All parts fit on one piece of 18 mm birch ply at least %%SHEET%% mm, laid out in the sheet file below.</p>
 <div class="scroll"><table class="stack"><thead><tr><th>Part</th><th>Name</th><th>Qty</th><th>Size (mm)</th><th>Details</th></tr></thead><tbody>%%ROWS%%</tbody></table></div>
 <div class="parts">%%CARDS%%</div>
+
+<h2 id="sheet">A full 8 × 4 ft sheet: four crates and spares</h2>
+<p>To make several, one standard 2440 × 1220 mm sheet holds all the parts for four crates, plus two spare front panels and three spare top rails, with 10 mm gaps for a 6 mm bit. The parts cover about %%SHEETUSE%% of the sheet; a fifth crate doesn't fit.</p>
+<figure class="sheet"><img src="%%SHEETSVG%%" alt="Layout of an 8 by 4 foot sheet with all panels for four crates and five spare parts" loading="lazy"></figure>
+<ul class="kit">
+  <li><b>Crate parts:</b> 8 sides, 4 backs, 4 front panels, 4 top rails and 4 bottoms.</li>
+  <li><b>Spares:</b> one front panel and one top rail with the grain running the normal way, plus one front panel and two rails turned sideways to fill the gaps. The turned ones have the face grain running across, so they're backups if a part splits or chips.</li>
+  <li><b>Offcuts:</b> a 345 × 280 mm piece, a 122 × 200 mm piece and a 37 mm strip along one long edge.</li>
+</ul>
+<div class="row"><a class="dl" href="%%DL_SHEET%%" data-name="premium-crate-4x-8x4-sheet-6mm-bit.dxf">8 × 4 sheet DXF</a></div>
 
 <h2>Materials and finish</h2>
 <ul class="kit">

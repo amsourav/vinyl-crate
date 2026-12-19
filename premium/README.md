@@ -33,6 +33,7 @@ Joinery: 20 mm fingers, 0.15 mm play per face; mortises 0.2 mm over the tenons. 
 |---|---|
 | `files/premium-crate-all-panels-layout.dxf` | All six panels on one 1203 × 685 mm sheet, reliefs for a 3 mm bit |
 | `files/premium-crate-all-panels-layout-6mm-bit.dxf` | Same layout, reliefs for a 6 mm bit |
+| `files/premium-crate-4x-8x4-sheet-6mm-bit.dxf` | Four crates plus 2 spare front panels and 3 spare rails on one 2440 × 1220 mm sheet, 10 mm gaps, about 77% used |
 | `files/premium-crate-{A,B,C,D,E}-*.dxf` | One DXF per panel (3 mm bit) |
 | `files/premium-crate.step` | Assembled crate, each panel a named part |
 | `files/premium-crate.stl` | Assembled crate as one mesh |

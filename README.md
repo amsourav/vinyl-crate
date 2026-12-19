@@ -5,10 +5,14 @@ An open-top crate for 12-inch LPs in 12 mm plywood, sized like a record-store cr
 > **How this was made:** the whole design, from the 3D model and cut list to the CNC files and this repo, was built with Claude Duet on my phone, starting from a few photos I took of a record-store crate.
 
 
-- **3D model and assembly steps:** [index.html](index.html), the interactive page (rotate, pull apart, step through assembly)
-- **Specs and cut list:** [specs.html](specs.html)
-- **Cut and CAD files:** [`files/`](files)
-- **Premium version:** [`premium/`](premium), 18 mm birch ply with finger joints and a tenoned bottom, no screws
+**Live site:** one page with tabs to switch between the two designs: https://amsourav.github.io/vinyl-crate/
+
+There are two designs:
+
+- **Premium** ([`premium/`](premium)): 18 mm birch ply, finger-jointed corners, a bottom held by through-tenons, no screws. 3D page, cut list, an 8 × 4 ft sheet layout for 4 crates plus spares, DXF/STEP/STL and generator scripts.
+- **Original** (this folder): 12 mm ply with glued and screwed butt joints. 3D page [original.html](original.html), cut list [specs.html](specs.html), files in [`files/`](files), including an 8 × 4 ft sheet layout for 5 crates plus spare rails.
+
+The sections below describe the original design.
 
 ## Size
 
@@ -35,6 +39,7 @@ Hardware: 30 countersunk wood screws 4 × 35 mm, PVA wood glue.
 
 | File | What it is |
 |---|---|
+| `files/vinyl-crate-5x-8x4-sheet.dxf` | Five crates and three spare rails on one 2440 × 1220 mm sheet, 8 mm gaps |
 | `files/vinyl-crate-all-panels-layout.dxf` | All six panels nested on one 1176 × 636 mm sheet, for a CNC shop |
 | `files/vinyl-crate-{A,B,C,D,E}-*.dxf` | One DXF per panel |
 | `files/vinyl-crate.step` | Assembled crate with named parts (Fusion, FreeCAD, Onshape) |

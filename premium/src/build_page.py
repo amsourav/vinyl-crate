@@ -45,15 +45,18 @@ def build(mode):
                     f'<span>{fmt(size[k][0])} × {fmt(size[k][1])} mm</span></figcaption></figure>' for k, n, q, d in PARTS)
     if mode == 'artifact':
         dl = {'step': 'dl/premium-crate-step.txt', 'stl': 'dl/premium-crate-stl.txt',
-              'dxf': 'dl/premium-crate-all-panels-layout-dxf.txt', 'dxf6': 'dl/premium-crate-all-panels-layout-6mm-bit-dxf.txt'}
+              'dxf': 'dl/premium-crate-all-panels-layout-dxf.txt', 'dxf6': 'dl/premium-crate-all-panels-layout-6mm-bit-dxf.txt',
+              'sheet': 'dl/premium-crate-4x-8x4-sheet-6mm-bit-dxf.txt', 'svg': 'premium-sheet.svg'}
     else:
         dl = {'step': 'files/premium-crate.step', 'stl': 'files/premium-crate.stl',
-              'dxf': 'files/premium-crate-all-panels-layout.dxf', 'dxf6': 'files/premium-crate-all-panels-layout-6mm-bit.dxf'}
+              'dxf': 'files/premium-crate-all-panels-layout.dxf', 'dxf6': 'files/premium-crate-all-panels-layout-6mm-bit.dxf',
+              'sheet': 'files/premium-crate-4x-8x4-sheet-6mm-bit.dxf', 'svg': 'files/premium-crate-4x-8x4-sheet.svg'}
     rep = {
         '%%ROWS%%': rows, '%%CARDS%%': cards,
         '%%DL_STEP%%': dl['step'], '%%DL_STL%%': dl['stl'], '%%DL_DXF%%': dl['dxf'], '%%DL_DXF6%%': dl['dxf6'],
         '%%SHEET%%': f"{fmt(lay['W'])} × {fmt(lay['H'])}",
-        '%%MODE%%': mode,
+        '%%MODE%%': mode, '%%DL_SHEET%%': dl['sheet'], '%%SHEETSVG%%': dl['svg'],
+        '%%SHEETUSE%%': str(round(json.load(open('/home/user/premium/sheet8x4.json'))['use'])) + '%',
     }
     for a, b in rep.items():
         tpl = tpl.replace(a, b)
@@ -73,5 +76,8 @@ if __name__ == '__main__':
     shutil.copy(f'{F}/premium-crate.stl', f'{art}/dl/premium-crate-stl.txt')
     shutil.copy(f'{F}/premium-crate-all-panels-layout.dxf', f'{art}/dl/premium-crate-all-panels-layout-dxf.txt')
     shutil.copy(f'{F}/premium-crate-all-panels-layout-6mm-bit.dxf', f'{art}/dl/premium-crate-all-panels-layout-6mm-bit-dxf.txt')
+    shutil.copy(f'{F}/premium-crate-4x-8x4-sheet-6mm-bit.dxf', f'{art}/dl/premium-crate-4x-8x4-sheet-6mm-bit-dxf.txt')
+    shutil.copy('/home/user/premium/premium-sheet.svg', f'{art}/premium-sheet.svg')
+    shutil.copy('/home/user/premium/premium-sheet.svg', f'{F}/premium-crate-4x-8x4-sheet.svg')
     os.rmdir(f'{ROOT}/site')
     print('ok')
