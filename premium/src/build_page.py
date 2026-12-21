@@ -46,15 +46,15 @@ def build(mode):
                     f'<span>{fmt(size[k][0])} × {fmt(size[k][1])} mm</span></figcaption></figure>' for k, n, q, d in PARTS)
     if mode == 'artifact':
         dl = {'step': 'dl/premium-crate-step.txt', 'stl': 'dl/premium-crate-stl.txt',
-              'dxf': 'dl/premium-crate-all-panels-layout-dxf.txt', 'dxf6': 'dl/premium-crate-all-panels-layout-6mm-bit-dxf.txt',
-              'sheet': 'dl/premium-crate-3x-layout-6mm-bit-dxf.txt', 'svg': 'premium-3x-layout.svg'}
+              'dxf': 'dl/premium-crate-all-panels-layout-dxf.txt',
+              'sheet': 'dl/premium-crate-3x-layout-dxf.txt', 'svg': 'premium-3x-layout.svg'}
     else:
         dl = {'step': 'files/premium-crate.step', 'stl': 'files/premium-crate.stl',
-              'dxf': 'files/premium-crate-all-panels-layout.dxf', 'dxf6': 'files/premium-crate-all-panels-layout-6mm-bit.dxf',
-              'sheet': 'files/premium-crate-3x-layout-6mm-bit.dxf', 'svg': 'files/premium-crate-3x-layout.svg'}
+              'dxf': 'files/premium-crate-all-panels-layout.dxf',
+              'sheet': 'files/premium-crate-3x-layout.dxf', 'svg': 'files/premium-crate-3x-layout.svg'}
     rep = {
         '%%ROWS%%': rows, '%%CARDS%%': cards,
-        '%%DL_STEP%%': dl['step'], '%%DL_STL%%': dl['stl'], '%%DL_DXF%%': dl['dxf'], '%%DL_DXF6%%': dl['dxf6'],
+        '%%DL_STEP%%': dl['step'], '%%DL_STL%%': dl['stl'], '%%DL_DXF%%': dl['dxf'],
         '%%SHEET%%': f"{fmt(lay['W'])} × {fmt(lay['H'])}",
         '%%MODE%%': mode, '%%DL_SHEET%%': dl['sheet'], '%%SHEETSVG%%': dl['svg'],
         '%%M3W%%': str(m3['W']), '%%M3H%%': str(m3['H']), '%%M3USE%%': str(m3['use']) + '%',
@@ -76,8 +76,7 @@ if __name__ == '__main__':
     shutil.copy(f'{F}/premium-crate.step', f'{art}/dl/premium-crate-step.txt')
     shutil.copy(f'{F}/premium-crate.stl', f'{art}/dl/premium-crate-stl.txt')
     shutil.copy(f'{F}/premium-crate-all-panels-layout.dxf', f'{art}/dl/premium-crate-all-panels-layout-dxf.txt')
-    shutil.copy(f'{F}/premium-crate-all-panels-layout-6mm-bit.dxf', f'{art}/dl/premium-crate-all-panels-layout-6mm-bit-dxf.txt')
-    shutil.copy(f'{F}/premium-crate-3x-layout-6mm-bit.dxf', f'{art}/dl/premium-crate-3x-layout-6mm-bit-dxf.txt')
+    shutil.copy(f'{F}/premium-crate-3x-layout.dxf', f'{art}/dl/premium-crate-3x-layout-dxf.txt')
     shutil.copy('/home/user/premium/premium-3x-layout.svg', f'{art}/premium-3x-layout.svg')
     shutil.copy('/home/user/premium/premium-3x-layout.svg', f'{F}/premium-crate-3x-layout.svg')
     os.rmdir(f'{ROOT}/site')

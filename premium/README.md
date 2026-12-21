@@ -12,7 +12,7 @@ A finger-jointed version of the record crate, in 18.5 mm HDMR board. No screws: 
 |---|---|
 | Outside (L × W × H) | 413 × 373 × 280 |
 | Inside | 376 × 336, floor 28 mm up |
-| Material | 18.5 mm HDMR (±0.2), one piece at least 1207 × 686 |
+| Material | 18.5 mm HDMR (±0.2), one piece at least 1195 × 680 |
 | Weight | about 8 kg |
 
 ## Cut list (one crate, cut sizes incl. 0.5 mm proud fingers)
@@ -31,9 +31,8 @@ Joinery is sized for the thickest sheet in HDMR’s 18.5 ± 0.2 mm range: notche
 
 | File | What it is |
 |---|---|
-| `files/premium-crate-all-panels-layout.dxf` | All six panels in one 1187 × 666 mm drawing, reliefs for a 3 mm bit |
-| `files/premium-crate-all-panels-layout-6mm-bit.dxf` | Same layout, reliefs for a 6 mm bit |
-| `files/premium-crate-3x-layout-6mm-bit.dxf` | Three crates in one 1688 × 1144 mm drawing (HyperFabs limit 2000 mm), 10 mm gaps |
+| `files/premium-crate-all-panels-layout.dxf` | All six panels for one crate in one 1175 × 660 mm drawing, 6 mm gaps, reliefs for a 3 mm bit. Upload this one to HyperFabs |
+| `files/premium-crate-3x-layout.dxf` | Three crates in one 1676 × 1132 mm drawing (HyperFabs limit 2000 mm), 6 mm gaps, reliefs for a 3 mm bit |
 | `files/premium-crate-{A,B,C,D,E}-*.dxf` | One DXF per panel (3 mm bit) |
 | `files/premium-crate.step` | Assembled crate, each panel a named part |
 | `files/premium-crate.stl` | Assembled crate as one mesh |

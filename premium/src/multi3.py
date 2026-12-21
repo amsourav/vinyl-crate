@@ -1,12 +1,12 @@
 """Three premium crates in one drawing that fits HyperFabs' 2000 mm drawing limit
-(and a standard 2440 x 1220 sheet). Reliefs for a 6 mm bit, 10 mm gaps. No sheet border:
+(and a standard 2440 x 1220 sheet). Reliefs and 6 mm gaps for HyperFabs' 3 mm bit. No sheet border:
 HyperFabs measures the drawing from everything in the file."""
 import sys, json
 sys.path.insert(0, '/home/user/premium')
 import cad, export, parts as p
 import cadquery as cq
-G = 10.0
-faces = {k: cad.panel_face(k, 3.2) for k, *_ in p.PANELS}
+G = 6.0
+faces = {k: cad.panel_face(k, 1.6) for k, *_ in p.PANELS}
 bb = lambda f: f.BoundingBox()
 W = {k: bb(f).xlen for k, f in faces.items()}; H = {k: bb(f).ylen for k, f in faces.items()}
 place = []
@@ -35,6 +35,6 @@ d = export.new_doc(); msp = d.modelspace()
 for f, (k, x, y) in zip(placed, place):
     export.write_face(msp, f, 0, 0)
     b = bb(f); msp.add_text(k, height=11, dxfattribs={'layer': 'LABEL'}).set_placement((b.xmin + 25, b.ymin + 20))
-out = '/mnt/project-files/vinyl-crate-premium/files/premium-crate-3x-layout-6mm-bit.dxf'
+out = '/mnt/project-files/vinyl-crate-premium/files/premium-crate-3x-layout.dxf'
 d.saveas(out); print('saved', out)
 json.dump({'W': round(ext[0]), 'H': round(ext[1]), 'use': round(100*area/(ext[0]*ext[1]))}, open('/home/user/premium/multi3.json', 'w'))

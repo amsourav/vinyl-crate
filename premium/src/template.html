@@ -111,10 +111,10 @@ ul.kit{padding-left:20px;margin:10px 0}ul.kit li{margin:4px 0;max-width:68ch}
 <div class="parts">%%CARDS%%</div>
 
 <h2 id="sheet">Three crates in one cutting file</h2>
-<p>HyperFabs accepts drawings up to 2000 mm on a side, so this file nests every part for three crates into %%M3W%% × %%M3H%% mm, with 10 mm gaps for a 6 mm bit. It also fits on one standard 2440 × 1220 mm sheet. The parts fill about %%M3USE%% of the drawing; a fourth crate would push it past 2000 mm.</p>
+<p>HyperFabs accepts drawings up to 2000 mm on a side, so this file nests every part for three crates into %%M3W%% × %%M3H%% mm, with 6 mm gaps between parts. It also fits on one standard 2440 × 1220 mm sheet. The parts fill about %%M3USE%% of the drawing; a fourth crate would push it past 2000 mm.</p>
 <figure class="sheet"><img src="%%SHEETSVG%%" alt="Layout of all panels for three crates in one drawing" loading="lazy"></figure>
 <p>Parts: 6 sides, 3 backs, 3 front panels, 3 top rails and 3 bottoms. Every part is between 50 mm and 500 mm, inside HyperFabs’ part size limits.</p>
-<div class="row"><a class="dl" href="%%DL_SHEET%%" data-name="premium-crate-3x-layout-6mm-bit.dxf">Three-crate layout DXF</a></div>
+<div class="row"><a class="dl" href="%%DL_SHEET%%" data-name="premium-crate-3x-layout.dxf">Three-crate layout DXF</a></div>
 
 <h2>Materials and finish</h2>
 <ul class="kit">
@@ -129,13 +129,12 @@ ul.kit{padding-left:20px;margin:10px 0}ul.kit li{margin:4px 0;max-width:68ch}
   <a class="dl" href="%%DL_DXF%%" data-name="premium-crate-all-panels-layout.dxf">Sheet layout DXF</a>
   <a class="dl" href="%%DL_STEP%%" data-name="premium-crate.step">STEP</a>
   <a class="dl" href="%%DL_STL%%" data-name="premium-crate.stl">STL</a>
-  <a class="dl" href="%%DL_DXF6%%" data-name="premium-crate-all-panels-layout-6mm-bit.dxf">Layout for a 6 mm bit</a>
 </div>
 <p id="dlnote"></p>
 <ul class="kit">
   <li><b>All through cuts:</b> no pockets or engraving, so any 2D CNC router can cut it. Units are mm.</li>
   <li><b>Layers:</b> panel outlines are on <code>CUT_OUTLINE</code>, mortises and hand slots on <code>CUT_INSIDE</code>. Cut the inside shapes first.</li>
-  <li><b>Corner reliefs:</b> every inside corner has a small round relief (a dogbone) so the fingers seat fully. The main files suit a 3 mm bit; use the 6 mm layout if the shop routes 18.5 mm board with a 6 mm bit.</li>
+  <li><b>Corner reliefs:</b> every inside corner has a small round relief (a dogbone, 3.2 mm across) so the fingers seat fully. They’re sized for the 3 mm bit HyperFabs routes with, and parts sit 6 mm apart.</li>
   <li><b>Fit:</b> HDMR comes 18.5 mm ±0.2 mm, so the joints are sized for the thickest sheet. Notches are 18.7 mm deep and the bottom’s mortises are 18.9 × 60.2 or 50.2 mm, leaving 0.1 mm per side on an 18.7 mm sheet. A thinner sheet leaves the proud ends up to 0.9 mm long, which you sand off. Fingers have 0.15 mm of play per face.</li>
 </ul>
 <p class="note">The first version of this crate, in 12 mm ply with screwed butt joints, is a separate design with its own files.</p>

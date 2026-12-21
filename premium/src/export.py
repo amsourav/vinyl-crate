@@ -58,7 +58,7 @@ def write_face(msp, face, dx, dy):
 
 FILE = {'A': 'A-side-x2', 'B': 'B-back', 'C': 'C-front-panel', 'D': 'D-top-rail', 'E': 'E-bottom'}
 
-def layout_positions(faces, gap=12, margin=10):
+def layout_positions(faces, gap=6, margin=10):
     """Two rows: bottom, front panel with rail above it, back; then the two sides. Returns {(key,i): (dx,dy)}."""
     bb = {k: f.BoundingBox() for k, f in faces.items()}
     pos = {}
@@ -99,8 +99,6 @@ def export_dxfs(r, suffix, per_part=True):
 if __name__ == '__main__':
     faces, pos, W, H = export_dxfs(1.6, '')
     print('layout 3mm bit', round(W, 1), 'x', round(H, 1))
-    _, _, W6, H6 = export_dxfs(3.2, '-6mm-bit', per_part=False)
-    print('layout 6mm bit', round(W6, 1), 'x', round(H6, 1))
     json.dump({'W': W, 'H': H, 'pos': {f'{k}{i}': v for (k, i), v in pos.items()}}, open('/home/user/premium/layout.json', 'w'))
 
     # 3D: STEP assembly with named, coloured parts, and STL
