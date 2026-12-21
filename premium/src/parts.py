@@ -4,7 +4,10 @@ Box (finger) joints at all four corners, bottom held by through-tenons.
 """
 import math
 
-T   = 18.0    # sheet thickness (measure the real sheet and change this)
+T_NOM = 18.5  # HDMR 18.5 mm +/- 0.2 (HyperFabs CNC routing)
+T   = 18.7    # joints sized for the thickest sheet in the tolerance (18.5 + 0.2): notches,
+              # mortises and panel offsets all accept 18.7 mm; thinner sheets just leave the
+              # proud fingers a little longer before sanding
 P   = 0.5     # fingers and tenons stand proud by this much, sanded flush after glue-up
 C   = 0.075   # finger side clearance (each finger narrowed by C per side)
 CM  = 0.10    # mortise clearance per side

@@ -76,4 +76,4 @@ if __name__ == '__main__':
             worst = max(worst, v)
     print('max overlap mm3', worst)
     tot = sum(s.Volume() for *_, s in solids)
-    print('total volume cm3', round(tot/1000, 1), 'mass at 680 kg/m3:', round(tot*1e-9*680, 2), 'kg')
+    print('total volume cm3', round(tot/1000, 1), 'mass at 850 kg/m3 (HDMR):', round(tot*1e-9*850, 2), 'kg')
