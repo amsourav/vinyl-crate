@@ -1,5 +1,8 @@
 # Vinyl record crate
 
+> [!WARNING]
+> **Not built yet.** Neither design has been tested by building a real crate. The first one is out for fabrication now, and I’ll share photos of the finished crate here soon. Until then, treat the sizes and cut files as untested.
+
 An open-top crate for 12-inch LPs in 12 mm plywood, sized like a record-store crate. It holds about 80 records.
 
 > **How this was made:** the whole design, from the 3D model and cut list to the CNC files and this repo, was built with Claude Duet on my phone, starting from a few photos I took of a record-store crate.

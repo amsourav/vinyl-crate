@@ -1,5 +1,8 @@
 # Premium vinyl record crate
 
+> [!WARNING]
+> **Not built yet.** Neither design has been tested by building a real crate. The first one is out for fabrication now, and I’ll share photos of the finished crate here soon. Until then, treat the sizes and cut files as untested.
+
 A finger-jointed version of the record crate, in 18.5 mm HDMR board. No screws: interlocking finger joints at all four corners, a bottom held by eight through-tenons, glue, and a sealed, painted finish. It holds about 80 12-inch LPs.
 
 - **3D model, assembly steps and cut list:** [index.html](index.html)

@@ -25,12 +25,14 @@ a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 #bar2 small{color:var(--mute);margin-left:auto}
 #bar2 small a{color:inherit}
 iframe{flex:1;width:100%;border:0;display:block;background:var(--bg)}
+#warn{margin:0;padding:8px 16px;font-size:14px;line-height:1.4;background:light-dark(#fff4dc,#2a2111);border-bottom:1px solid light-dark(#e0a33a,#8a6420)}#warn strong{font-weight:600}
 </style>
 </head>
 <body>
 <header><b>Vinyl record crates</b>
   <nav id="tabs" aria-label="Design"><a href="#premium" data-d="premium">Premium · HDMR, finger joints</a><a href="#original" data-d="original">Original · 12 mm ply, screws</a></nav>
 </header>
+<p id="warn" role="note"><strong>Not built yet.</strong> Neither design has been tested by building a real crate. The first one is out for fabrication now, and I&#8217;ll share photos of the finished crate here soon. Until then, treat the sizes and cut files as untested.</p>
 <div id="bar2"><nav id="sub" aria-label="Section"><a href="#premium" data-v="model">3D model and steps</a><a href="#premium-cut-list" data-v="cut">Cut list and files</a></nav><small><a id="solo" href="premium/" target="_top">Open on its own</a></small></div>
 <iframe id="frame" title="Crate design" src="premium/"></iframe>
 <script>
